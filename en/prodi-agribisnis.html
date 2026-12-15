@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bachelor of Agribusiness Study Program, Faculty of Agriculture, Universitas Pembinaan Masyarakat Indonesia (UPMI)." />
+  <title>B.Sc. Agribusiness | Faculty of Agriculture UPMI</title>
+
+  <!-- Favicon Logo -->
+  <link rel="icon" type="image/png" href="../assets/img/logo-upmi-4.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- File CSS Terpisah -->
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span><i class="fa-solid fa-location-dot"></i>
+          <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer"> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang 20149 </a>
+        </span>
+        <span class="hide-mobile"><i class="fa-solid fa-envelope"></i> 
+          <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+        </span>
+      </div>
+      <div class="topbar-links">
+        <a href="#siakad">SIAKAD</a>
+        <a href="#elearning">E-Learning</a>
+        <a href="#jurnal">Jurnal OJS</a>
+        <a href="index.html">Portal Faperta</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER & NAVBAR ================= -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">FAKULTAS PERTANIAN</span>
+          <span class="brand-subtitle">Universitas Pembinaan Masyarakat Indonesia</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu Navigasi" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li>
+            <a href="index.html" class="nav-link" data-id="Beranda" data-en="Home">Beranda</a>
+          </li>
+
+          <li class="nav-item-dropdown">
+            <a href="profil.html" class="nav-link dropdown-trigger">
+              <span data-id="Profil" data-en="Profile">Profil</span> <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="profil.html#sambutan-sejarah" data-id="Sambutan & Sejarah" data-en="Welcome & History">Sambutan & Sejarah</a></li>
+              <li><a href="profil.html#visi-misi" data-id="Visi, Misi & Tujuan" data-en="Vision, Mission & Goals">Visi, Misi & Tujuan</a></li>
+              <li><a href="profil.html#pimpinan" data-id="Pimpinan & Struktur" data-en="Leadership & Structure">Pimpinan & Struktur</a></li>
+              <li><a href="profil.html#akreditasi" data-id="Akreditasi & Mutu" data-en="Accreditation & Quality">Akreditasi & Mutu</a></li>
+              <li><a href="profil.html#mitra" data-id="Kerja Sama Mitra" data-en="Partnerships">Kerja Sama Mitra</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item-dropdown">
+            <a href="#tentang-prodi" class="nav-link active dropdown-trigger">
+              <span data-id="Program Studi" data-en="Study Programs">Program Studi</span> <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="prodi-agroteknologi.html" data-id="S1 Agroteknologi" data-en="B.Sc. Agrotechnology">S1 Agroteknologi</a></li>
+              <li><a href="prodi-agribisnis.html" data-id="S1 Agribisnis" data-en="B.Sc. Agribusiness">S1 Agribisnis</a></li>
+            </ul>
+          </li>
+
+          <li>
+            <a href="fasilitas-riset.html" class="nav-link" data-id="Fasilitas & Riset" data-en="Facilities & Research">Fasilitas & Riset</a>
+          </li>
+          <li>
+            <a href="berita.html" class="nav-link" data-id="Berita & Agenda" data-en="News & Events">Berita & Agenda</a>
+          </li>
+          <li class="nav-cta-wrapper">
+            <a href="#pmb" class="btn btn-gold" data-id="Daftar PMB" data-en="Apply Now">Daftar PMB</a>
+          </li>
+          <!-- Tombol Pengalih Bahasa ID / EN (Responsif Desktop & Mobile) -->
+          <li class="nav-lang-wrapper">
+            <div class="lang-switcher" aria-label="Select Language">
+              <a href="../prodi-agribisnis.html" class="lang-btn">ID</a>
+              <span class="lang-divider">|</span>
+              <a href="prodi-agribisnis.html" class="lang-btn active">EN</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= PAGE HERO (SUB-HALAMAN PRODI) ================= -->
+  <section class="page-hero">
+    <div class="hero-pattern"></div>
+    <div class="container page-hero-inner fade-up">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-id="Beranda" data-en="Home">Beranda</a>
+        <span>/</span>
+        <a href="index.html#prodi" data-id="Program Studi" data-en="Study Programs">Program Studi</a>
+        <span>/</span>
+        <span class="current" data-id="S1 Agribisnis" data-en="B.Sc. Agribusiness">S1 Agribisnis</span>
+      </nav>
+
+      <div class="page-hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-chart-line"></i> <span data-id="Program Sarjana (Strata-1)" data-en="Undergraduate Program (Bachelor)">Program Sarjana (Strata-1)</span></span>
+        <h1 data-id="Program Studi S1 Agribisnis" data-en="Bachelor of Agribusiness Study Program">Program Studi S1 Agribisnis</h1>
+        <p data-id="Memadukan ilmu pertanian dengan manajemen bisnis modern, ekonomi sumber daya, rantai pasok pangan, pemasaran digital komoditas, serta pemberdayaan kelembagaan petani." data-en="Integrating agricultural science with modern business management, resource economics, food supply chains, digital commodity marketing, and farmer institutional empowerment.">
+          Memadukan ilmu pertanian dengan manajemen bisnis modern, ekonomi sumber daya, rantai pasok pangan, 
+          pemasaran digital komoditas, serta pemberdayaan kelembagaan petani.
+        </p>
+
+        <!-- Meta Ringkas Prodi -->
+        <div class="prodi-meta-strip">
+          <div class="meta-pill">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <small data-id="Gelar Lulusan" data-en="Academic Degree">Gelar Lulusan</small>
+              <strong>Sarjana Pertanian (S.P.)</strong>
+            </div>
+          </div>
+          <div class="meta-pill">
+            <i class="fa-solid fa-award"></i>
+            <div>
+              <small data-id="Status Akreditasi" data-en="Accreditation Status">Status Akreditasi</small>
+              <strong>Terakreditasi BAN-PT</strong>
+            </div>
+          </div>
+          <div class="meta-pill">
+            <i class="fa-solid fa-book-open"></i>
+            <div>
+              <small data-id="Beban & Masa Studi" data-en="Credits & Duration">Beban & Masa Studi</small>
+              <strong>144 SKS / 8 Semester</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SUB-NAVIGASI CEPAT (STICKY) ================= -->
+  <div class="subnav-wrapper">
+    <div class="container">
+      <div class="subnav-scroll">
+        <a href="#tentang-prodi" class="subnav-link" data-id="Tentang Prodi" data-en="About Program">Tentang Prodi</a>
+        <a href="#profil-lulusan" class="subnav-link" data-id="Profil Lulusan" data-en="Graduate Profiles">Profil Lulusan</a>
+        <a href="#kurikulum-obe" class="subnav-link" data-id="Kurikulum OBE" data-en="OBE Curriculum">Kurikulum OBE</a>
+        <a href="#dosen-prodi" class="subnav-link" data-id="Dosen Pengajar" data-en="Lecturers">Dosen Pengajar</a>
+        <a href="#pmb" class="subnav-link" data-id="Pendaftaran" data-en="Admission">Pendaftaran</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 1. TENTANG PRODI, VISI & MISI ================= -->
+  <section class="section" id="tentang-prodi">
+    <div class="container">
+      <!-- Gambaran Umum & Sidebar -->
+      <div class="prodi-detail-grid">
+        <div class="prodi-narrative fade-up">
+          <span class="section-tag" data-id="Gambaran Umum" data-en="Overview">Gambaran Umum</span>
+          <h2 data-id="Mencetak Wirausahawan & Manajer Bisnis Pertanian Modern" data-en="Developing Modern Agricultural Entrepreneurs & Business Managers">Mencetak Wirausahawan & Manajer Bisnis Pertanian Modern</h2>
+          <p>
+            Program Studi <strong>S1 Agribisnis Fakultas Pertanian UPMI</strong> berfokus pada penguasaan sistem bisnis 
+            pertanian secara menyeluruh—mulai dari pengadaan sarana produksi, manajemen usaha tani dan perkebunan, 
+            pengolahan hasil (agroindustri), hingga distribusi dan pemasaran ke pasar domestik maupun ekspor.
+          </p>
+          <p>
+            Mahasiswa dilatih menganalisis kelayakan finansial proyek pertanian, mengelola risiko rantai pasok pangan, 
+            memanfaatkan pemasaran digital (<em>e-commerce</em> agribisnis), serta merancang program penyuluhan dan 
+            penguatan ekonomi masyarakat pedesaan.
+          </p>
+        </div>
+
+        <!-- Sidebar Info Akademik -->
+        <aside class="prodi-sidebar fade-up">
+          <div class="sidebar-card">
+            <h3>Informasi Akademik</h3>
+            <ul class="info-list">
+              <li>
+                <span>Jenjang Pendidikan</span>
+                <strong>Sarjana (S1)</strong>
+              </li>
+              <li>
+                <span>Gelar Akademik</span>
+                <strong>Sarjana Pertanian (S.P.)</strong>
+              </li>
+              <li>
+                <span>Kurikulum</span>
+                <strong>Outcome-Based Education (OBE) & MBKM</strong>
+              </li>
+              <li>
+                <span>Kelas Perkuliahan</span>
+                <strong>Reguler Pagi & Kelas Karyawan</strong>
+              </li>
+              <li>
+                <span>Konsentrasi Minat</span>
+                <strong>Manajemen Agribisnis, Ekonomi Pertanian, Penyuluhan</strong>
+              </li>
+            </ul>
+            <div class="sidebar-actions">
+              <a href="#pmb" class="btn btn-gold btn-full">Daftar Prodi Ini</a>
+              <a href="#kurikulum-obe" class="btn btn-outline-army btn-full">Lihat Sebaran Mata Kuliah</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Visi & Misi Program Studi -->
+      <div class="prodi-vmt-block">
+        <!-- Visi Prodi -->
+        <div class="visi-banner fade-up">
+          <div class="visi-banner-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <div>
+            <span class="visi-label">VISI PROGRAM STUDI S1 AGRIBISNIS</span>
+            <p>
+              “Menjadi Program Studi Agribisnis yang islami, unggul dan berdaya saing nasional dan internasional dalam bidang perkebunan dan pangan tahun 2026.”
+            </p>
+          </div>
+        </div>
+
+        <!-- Misi Prodi -->
+        <div class="profil-box misi-single-box fade-up">
+          <div class="icon-circle"><i class="fa-solid fa-compass"></i></div>
+          <h3>Misi Program Studi</h3>
+          <ul class="misi-list">
+            <li>Melaksanakan pendidikan dan pengajaran yang sesuai dengan ilmu pengetahuan bidang agribisnis tanaman perkebunan dan pangan.</li>
+            <li>Melaksanakan penelitian yang dapat menjadi solusi bagi pengembangan ilmu agribisnis terutama tanaman perkebunan dan pangan, dalam rangka mewujudkan masyarakat islami secara nasional dan diakui secara internasional.</li>
+            <li>Melakukan pengabdian pada masyarakat berdasarkan hasil penelitian dosen dan mahasiswa sesuai dengan perkembangan IPTEK pada tingkat nasional dan internasional.</li>
+            <li>Melaksanakan Dakwah Islamiyah pada setiap kegiatan pendidikan, penelitian, dan pengabdian kepada masyarakat pada tingkat nasional dan internasional.</li>
+            <li>Melaksanakan kerja sama dengan berbagai instansi dalam rangka kegiatan pendidikan, penelitian, pengabdian kepada masyarakat, dan dakwah islamiyah berskala nasional dan internasional.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. PROFIL LULUSAN & PROSPEK KARIER ================= -->
+  <section class="section section-tinted" id="profil-lulusan">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Kompetensi & Karier</span>
+        <h2>Profil Lulusan & Prospek Profesi</h2>
+        <p>Lulusan S1 Agribisnis UPMI dibekali kompetensi manajerial, analisis ekonomi, teknologi digital, dan jiwa kewirausahaan untuk bersaing di lima bidang profesi strategis.</p>
+      </div>
+
+      <div class="lulusan-grid">
+        <!-- Profil Lulusan 1 -->
+        <article class="lulusan-card fade-up">
+          <div class="lulusan-card-top">
+            <div class="lulusan-icon"><i class="fa-solid fa-store"></i></div>
+            <span class="lulusan-num">Profil 01</span>
+          </div>
+          <h3>Agripreneur</h3>
+          <p>
+            Mampu merancang, membangun, mengembangkan, dan menerapkan teknologi digital pada unit bisnis pertanian secara mandiri maupun kolaboratif.
+          </p>
+          <div class="profesi-box">
+            <span class="profesi-label"><i class="fa-solid fa-briefcase"></i> Prospek Profesi:</span>
+            <p class="profesi-list">Agripreneur, pendiri usaha rintisan (<em>startup</em>) agribisnis digital, dan pelaku usaha agroindustri mandiri.</p>
+          </div>
+        </article>
+
+        <!-- Profil Lulusan 2 -->
+        <article class="lulusan-card fade-up">
+          <div class="lulusan-card-top">
+            <div class="lulusan-icon"><i class="fa-solid fa-tree"></i></div>
+            <span class="lulusan-num">Profil 02</span>
+          </div>
+          <h3>Asisten Kebun</h3>
+          <p>
+            Mampu menyusun rencana dan mengelola alokasi sumber daya (lahan, tenaga kerja, sarana produksi) secara efisien, membuat keputusan berbasis data, serta menguasai manajemen risiko.
+          </p>
+          <div class="profesi-box">
+            <span class="profesi-label"><i class="fa-solid fa-briefcase"></i> Prospek Profesi:</span>
+            <p class="profesi-list">Asisten kebun, asisten afdeling, dan pengelola operasional perkebunan kelapa sawit maupun komoditas pangan.</p>
+          </div>
+        </article>
+
+        <!-- Profil Lulusan 3 -->
+        <article class="lulusan-card fade-up">
+          <div class="lulusan-card-top">
+            <div class="lulusan-icon"><i class="fa-solid fa-chart-pie"></i></div>
+            <span class="lulusan-num">Profil 03</span>
+          </div>
+          <h3>Konsultan dan Analis Agribisnis</h3>
+          <p>
+            Mampu menganalisis tren pasar komoditas, kelayakan bisnis, dan kebijakan pertanian khususnya di bidang perkebunan.
+          </p>
+          <div class="profesi-box">
+            <span class="profesi-label"><i class="fa-solid fa-briefcase"></i> Prospek Profesi:</span>
+            <p class="profesi-list">Konsultan agribisnis, analis pasar komoditas, analis kelayakan investasi, dan analis pembiayaan perkebunan.</p>
+          </div>
+        </article>
+
+        <!-- Profil Lulusan 4 -->
+        <article class="lulusan-card fade-up">
+          <div class="lulusan-card-top">
+            <div class="lulusan-icon"><i class="fa-solid fa-people-group"></i></div>
+            <span class="lulusan-num">Profil 04</span>
+          </div>
+          <h3>Fasilitator dan Penyuluh Pertanian</h3>
+          <p>
+            Mampu berkomunikasi secara persuasif, menguasai teknik negosiasi, dan menjadi penggerak (<em>influencer</em>) untuk mengubah pola pikir masyarakat pedesaan menuju modernisasi pertanian.
+          </p>
+          <div class="profesi-box">
+            <span class="profesi-label"><i class="fa-solid fa-briefcase"></i> Prospek Profesi:</span>
+            <p class="profesi-list">Fasilitator pemberdayaan masyarakat, penyuluh pertanian lapangan, dan pendamping kelembagaan petani/BUMDes.</p>
+          </div>
+        </article>
+
+        <!-- Profil Lulusan 5 -->
+        <article class="lulusan-card fade-up">
+          <div class="lulusan-card-top">
+            <div class="lulusan-icon"><i class="fa-solid fa-building-columns"></i></div>
+            <span class="lulusan-num">Profil 05</span>
+          </div>
+          <h3>Birokrat dan Perencana Pembangunan</h3>
+          <p>
+            Mampu merancang kebijakan pembangunan pedesaan yang holistik, solutif, dan transformatif untuk kesejahteraan petani.
+          </p>
+          <div class="profesi-box">
+            <span class="profesi-label"><i class="fa-solid fa-briefcase"></i> Prospek Profesi:</span>
+            <p class="profesi-list">Birokrat/Aparatur Sipil Negara (ASN), perencana pembangunan wilayah pedesaan, dan perumus kebijakan sektor pertanian.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3. KURIKULUM OBE (FILTER PER SEMESTER) ================= -->
+  <section class="section" id="kurikulum-obe">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Struktur Akademik</span>
+        <h2>Sebaran Mata Kuliah Kurikulum OBE</h2>
+        <p>Gunakan filter semester di bawah ini untuk melihat daftar mata kuliah beserta bobot SKS.</p>
+      </div>
+
+      <!-- Tombol Filter Semester (Scrollable di Mobile) -->
+      <div class="semester-filter-bar fade-up" role="tablist">
+        <button class="sem-btn active" data-sem="all">Semua Semester</button>
+        <button class="sem-btn" data-sem="1">Semester 1</button>
+        <button class="sem-btn" data-sem="2">Semester 2</button>
+        <button class="sem-btn" data-sem="3">Semester 3</button>
+        <button class="sem-btn" data-sem="4">Semester 4</button>
+        <button class="sem-btn" data-sem="5">Semester 5</button>
+        <button class="sem-btn" data-sem="6">Semester 6</button>
+        <button class="sem-btn" data-sem="7-8">Semester 7 & 8</button>
+      </div>
+
+      <!-- Ringkasan Dinamis Jumlah MK & SKS -->
+      <div class="kurikulum-summary fade-up">
+        <span>Menampilkan: <strong id="mkCount">0</strong> Mata Kuliah</span>
+        <span>Total Bobot: <strong id="sksCount">0</strong> SKS</span>
+      </div>
+
+      <!-- Tabel Kurikulum Responsive -->
+      <div class="table-responsive fade-up">
+        <table class="kurikulum-table" id="kurikulumTable">
+          <thead>
+            <tr>
+              <th>Kode MK</th>
+              <th>Nama Mata Kuliah</th>
+              <th>Semester</th>
+              <th>SKS</th>
+              <th>Kategori</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Semester 1 -->
+            <tr data-semester="1" data-sks="3">
+              <td><code>AGB101</code></td>
+              <td><strong>Pengantar Ilmu Ekonomi Pertanian</strong></td>
+              <td>Semester 1</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="1" data-sks="3">
+              <td><code>AGB102</code></td>
+              <td><strong>Dasar-Dasar Manajemen & Bisnis Agribisnis</strong></td>
+              <td>Semester 1</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="1" data-sks="3">
+              <td><code>AGB103</code></td>
+              <td><strong>Dasar-Dasar Agronomi & Teknologi Budidaya</strong></td>
+              <td>Semester 1</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="1" data-sks="2">
+              <td><code>UNI101</code></td>
+              <td>Pendidikan Pancasila & Kewarganegaraan</td>
+              <td>Semester 1</td>
+              <td>2</td>
+              <td><span class="tag-umum">MK Wajib Umum</span></td>
+            </tr>
+
+            <!-- Semester 2 -->
+            <tr data-semester="2" data-sks="3">
+              <td><code>AGB201</code></td>
+              <td><strong>Ekonomi Mikro & Makro Agribisnis</strong></td>
+              <td>Semester 2</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="2" data-sks="3">
+              <td><code>AGB202</code></td>
+              <td><strong>Akuntansi & Manajemen Keuangan Agribisnis</strong></td>
+              <td>Semester 2</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="2" data-sks="3">
+              <td><code>AGB203</code></td>
+              <td><strong>Sosiologi Pedesaan & Kelembagaan Petani</strong></td>
+              <td>Semester 2</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+
+            <!-- Semester 3 -->
+            <tr data-semester="3" data-sks="3">
+              <td><code>AGB301</code></td>
+              <td><strong>Manajemen Produksi & Operasi Agroindustri</strong></td>
+              <td>Semester 3</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="3" data-sks="3">
+              <td><code>AGB302</code></td>
+              <td><strong>Manajemen Pemasaran Produk Pertanian</strong></td>
+              <td>Semester 3</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="3" data-sks="3">
+              <td><code>AGB303</code></td>
+              <td><strong>Statistika Ekonomi & Analisis Kuantitatif Bisnis</strong></td>
+              <td>Semester 3</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+
+            <!-- Semester 4 -->
+            <tr data-semester="4" data-sks="3">
+              <td><code>AGB401</code></td>
+              <td><strong>Studi Kelayakan & Evaluasi Proyek Agribisnis</strong></td>
+              <td>Semester 4</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="4" data-sks="3">
+              <td><code>AGB402</code></td>
+              <td><strong>Manajemen Rantai Pasok (Supply Chain) Pangan</strong></td>
+              <td>Semester 4</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="4" data-sks="3">
+              <td><code>AGB403</code></td>
+              <td><strong>Komunikasi Bisnis & Penyuluhan Pertanian</strong></td>
+              <td>Semester 4</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+
+            <!-- Semester 5 -->
+            <tr data-semester="5" data-sks="3">
+              <td><code>AGB501</code></td>
+              <td><strong>Kewirausahaan & Inkubasi Bisnis Pertanian</strong></td>
+              <td>Semester 5</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="5" data-sks="3">
+              <td><code>AGB502</code></td>
+              <td><strong>Manajemen Risiko & Pembiayaan Agribisnis</strong></td>
+              <td>Semester 5</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="5" data-sks="3">
+              <td><code>AGB503</code></td>
+              <td><strong>Kebijakan Pembangunan Pertanian & Ketahanan Pangan</strong></td>
+              <td>Semester 5</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+
+            <!-- Semester 6 -->
+            <tr data-semester="6" data-sks="3">
+              <td><code>AGB601</code></td>
+              <td><strong>Pemasaran Digital (Digital Marketing) & E-Commerce Agribisnis</strong></td>
+              <td>Semester 6</td>
+              <td>3</td>
+              <td><span class="tag-pilihan">Peminatan / MBKM</span></td>
+            </tr>
+            <tr data-semester="6" data-sks="3">
+              <td><code>AGB602</code></td>
+              <td><strong>Perdagangan Internasional & Ekspor Komoditas</strong></td>
+              <td>Semester 6</td>
+              <td>3</td>
+              <td><span class="tag-pilihan">Peminatan / MBKM</span></td>
+            </tr>
+            <tr data-semester="6" data-sks="3">
+              <td><code>AGB603</code></td>
+              <td><strong>Metode Penelitian Sosial Ekonomi Pertanian</strong></td>
+              <td>Semester 6</td>
+              <td>3</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+
+            <!-- Semester 7 & 8 -->
+            <tr data-semester="7-8" data-sks="4">
+              <td><code>AGB701</code></td>
+              <td><strong>Praktik Kerja Lapangan (PKL) / Magang Perusahaan Agribisnis</strong></td>
+              <td>Semester 7</td>
+              <td>4</td>
+              <td><span class="tag-wajib">Wajib Prodi</span></td>
+            </tr>
+            <tr data-semester="7-8" data-sks="4">
+              <td><code>UNI702</code></td>
+              <td><strong>Kuliah Kerja Nyata (KKN) Tematik Pemberdayaan Desa</strong></td>
+              <td>Semester 7</td>
+              <td>4</td>
+              <td><span class="tag-umum">MK Wajib Umum</span></td>
+            </tr>
+            <tr data-semester="7-8" data-sks="6">
+              <td><code>AGB801</code></td>
+              <td><strong>Tugas Akhir / Skripsi & Publikasi Ilmiah</strong></td>
+              <td>Semester 8</td>
+              <td>6</td>
+              <td><span class="tag-wajib">Tugas Akhir</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. DOSEN PENGAJAR ================= -->
+  <section class="section section-tinted" id="dosen-prodi">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Sumber Daya Akademik</span>
+        <h2>Dosen Pengajar Program Studi</h2>
+        <p>Dibimbing oleh akademisi dan praktisi agribisnis dengan kepakaran di bidang ekonomi pertanian, manajemen rantai pasok, dan pemberdayaan masyarakat.</p>
+      </div>
+
+      <div class="dosen-grid">
+        <article class="dosen-card utama fade-up">
+          <div class="dosen-avatar">
+            <img src="assets/img/kaprodi-agribisnis.jpeg" alt="Ketua Program Studi S1 Agribisnis" />
+          </div>
+          <span class="dosen-role">Ketua Program Studi</span>
+          <h3>Dr. Nama Dosen Kaprodi, S.P., M.Si.</h3>
+          <p class="dosen-bidang">Kepakaran: Ekonomi Pertanian & Kebijakan Pangan</p>
+          <div class="dosen-links">
+            <a href="#" title="Profil SINTA">SINTA</a>
+            <a href="#" title="Google Scholar">Scholar</a>
+          </div>
+        </article>
+
+        <article class="dosen-card fade-up">
+          <div class="dosen-avatar">
+            <img src="assets/img/dosen-agribisnis-2.jpeg" alt="Dosen Tetap S1 Agribisnis" />
+          </div>
+          <span class="dosen-role">Dosen Tetap Prodi</span>
+          <h3>Ir. Nama Dosen Kedua, M.M.</h3>
+          <p class="dosen-bidang">Kepakaran: Manajemen Agribisnis & Rantai Pasok</p>
+          <div class="dosen-links">
+            <a href="#" title="Profil SINTA">SINTA</a>
+            <a href="#" title="Google Scholar">Scholar</a>
+          </div>
+        </article>
+
+        <article class="dosen-card fade-up">
+          <div class="dosen-avatar">
+            <img src="assets/img/dosen-agribisnis-3.jpeg" alt="Dosen Tetap S1 Agribisnis" />
+          </div>
+          <span class="dosen-role">Dosen Tetap Prodi</span>
+          <h3>Nama Dosen Ketiga, S.P., M.Agr.</h3>
+          <p class="dosen-bidang">Kepakaran: Penyuluhan & Komunikasi Pembangunan</p>
+          <div class="dosen-links">
+            <a href="#" title="Profil SINTA">SINTA</a>
+            <a href="#" title="Google Scholar">Scholar</a>
+          </div>
+        </article>
+
+        <article class="dosen-card fade-up">
+          <div class="dosen-avatar">
+            <img src="assets/img/dosen-agribisnis-4.jpeg" alt="Dosen Tetap S1 Agribisnis" />
+          </div>
+          <span class="dosen-role">Dosen Tetap Prodi</span>
+          <h3>Nama Dosen Keempat, S.P., M.Si.</h3>
+          <p class="dosen-bidang">Kepakaran: Kewirausahaan & Pemasaran Digital</p>
+          <div class="dosen-links">
+            <a href="#" title="Profil SINTA">SINTA</a>
+            <a href="#" title="Google Scholar">Scholar</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA PMB ================= -->
+  <section class="cta-pmb" id="pmb">
+    <div class="container cta-pmb-inner fade-up">
+      <div class="cta-pmb-text">
+        <span class="badge-gold-soft">Penerimaan Mahasiswa Baru T.A. 2026/2027</span>
+        <h2>Tertarik Bergabung di S1 Agribisnis UPMI?</h2>
+        <p>Tersedia jalur reguler, kelas karyawan, serta kesempatan beasiswa KIP-Kuliah dan beasiswa prestasi.</p>
+      </div>
+      <div class="cta-pmb-actions">
+        <a href="https://upmi.ac.id" target="_blank" rel="noopener" class="btn btn-gold btn-lg">
+          Daftar Online Sekarang
+        </a>
+        <a href="index.html#kontak" class="btn btn-outline-light btn-lg">
+          Hubungi Admin Fakultas
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand footer-brand">
+          <img src="assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-title">FAKULTAS PERTANIAN</span>
+            <span class="brand-subtitle">UPMI Medan</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Mencetak sarjana pertanian yang kompeten, berintegritas, dan mampu menciptakan solusi nyata bagi sektor agrikultur dan pangan.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/upmimedanofficial/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/p/Upmi-Medanofficial-61572258009393/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/@upmimedannofficial" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@upmimedanofficial" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Program Studi</h4>
+        <ul>
+          <li><a href="prodi-agroteknologi.html">S1 Agroteknologi</a></li>
+          <li><a href="prodi-agribisnis.html">S1 Agribisnis</a></li>
+          <li><a href="#kurikulum-obe">Kurikulum OBE</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Layanan Digital</h4>
+        <ul>
+          <li><a href="#siakad">Sistem Informasi Akademik</a></li>
+          <li><a href="#elearning">E-Learning UPMI</a></li>
+          <li><a href="#jurnal">Jurnal Ilmiah Pertanian</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak Fakultas</h4>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus I:</strong> Jl. Teladan No. 15, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20217 — 
+              <a href="https://maps.app.goo.gl/xDyAohk98eztLFNKA" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus II:</strong> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang, Sumatera Utara 20149 — 
+              <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus III:</strong> Jl. Teladan No. 21, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20214 — 
+              <a href="https://maps.app.goo.gl/xAySPYG81AcNcwAj9" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <a href="https://wa.me/6283197892765">+62 831-9789-2765</a> &middot; 
+              <a href="https://wa.me/6285361448416">+62 853-6144-8416</a> &middot; 
+              <a href="https://wa.me/6281397013663">+62 813-9701-3663</a> &middot; 
+              <a href="https://wa.me/6281375101017">+62 813-7510-1017</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+            </div>
+          </li>
+          <li><i class="fa-regular fa-clock"></i> Senin – Sabtu: 08.00 – 17.00 WIB</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Fakultas Pertanian — Universitas Pembinaan Masyarakat Indonesia (UPMI). Hak Cipta Dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

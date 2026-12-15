@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Website Resmi Fakultas Pertanian Universitas Pembinaan Masyarakat Indonesia (UPMI) Medan - Mencetak Inovator Pertanian Berkelanjutan dan Agribisnis Modern." />
+  <title>Fakultas Pertanian | Universitas Pembinaan Masyarakat Indonesia (UPMI)</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  
+  <!-- Google Fonts: Plus Jakarta Sans (Nyaman dibaca di Desktop & Mobile) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- File CSS Terpisah -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="assets/img/logo-upmi-4.png" />
+</head>
+<body>
+
+  <!-- ================= TOP BAR (LAYANAN CEPAT) ================= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span><i class="fa-solid fa-location-dot"></i>
+          <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer"> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang 20149 </a>
+        </span>
+        <span class="hide-mobile"><i class="fa-solid fa-envelope"></i> 
+          <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+        </span>
+      </div>
+      <div class="topbar-links">
+        <a href="https://dashboard.upmimedan.ac.id/mahasiswa/login">SIAKAD</a>
+        <a href="#elearning">E-Learning</a>
+        <a href="#jurnal">Jurnal OJS</a>
+        <a href="#portal-upmi">Portal UPMI</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER & NAVBAR ================= -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <!-- Brand / Logo -->
+      <a href="#beranda" class="brand">
+        <img src="assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">FAKULTAS PERTANIAN</span>
+          <span class="brand-subtitle">Universitas Pembinaan Masyarakat Indonesia</span>
+        </div>
+      </a>
+
+      <!-- Tombol Hamburger Mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu Navigasi" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Menu Navigasi -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+
+          <li class="nav-item-dropdown">
+            <a href="#profil" class="nav-link dropdown-trigger">
+              Profil <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="profil.html#sambutan-sejarah">Sambutan & Sejarah</a></li>
+                <li><a href="profil.html#visi-misi">Visi, Misi & Tujuan</a></li>
+                <li><a href="profil.html#pimpinan">Pimpinan & Struktur</a></li>
+                <li><a href="profil.html#akreditasi">Akreditasi & Mutu</a></li>
+                <li><a href="profil.html#mitra">Kerja Sama Mitra</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item-dropdown">
+            <a href="#prodi" class="nav-link dropdown-trigger">
+              Program Studi <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="prodi-agroteknologi.html" data-select-tab="agroteknologi">S1 Agroteknologi</a></li>
+              <li><a href="prodi-agribisnis.html" data-select-tab="agribisnis">S1 Agribisnis</a></li>
+              <li><a href="#kurikulum">Kurikulum OBE</a></li>
+            </ul>
+          </li>
+
+          <li><a href="fasilitas-riset.html" class="nav-link">Fasilitas & Riset</a></li>
+          <li><a href="#berita" class="nav-link">Berita & Agenda</a></li>
+          <li class="nav-cta-wrapper">
+            <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Daftar PMB</a>
+          </li>
+          
+          <!-- Tombol Pengalih Bahasa ID / EN (Responsif Desktop & Mobile) -->
+          <li class="nav-lang-wrapper">
+            <div class="lang-switcher" aria-label="Pilih Bahasa">
+              <a href="index.html" class="lang-btn active">ID</a>
+              <span class="lang-divider">|</span>
+              <a href="en/index.html" class="lang-btn">EN</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="beranda">
+    <div class="hero-pattern"></div>
+    <div class="container hero-grid">
+      <div class="hero-content fade-up">
+        <div class="hero-badge">
+          <i class="fa-solid fa-leaf"></i> Kampus Unggul Inovasi Pertanian Berkelanjutan
+        </div>
+        <h1>Membangun Masa Depan Ketahanan Pangan & Agribisnis Modern</h1>
+        <p>
+          Fakultas Pertanian UPMI mengintegrasikan ilmu agronomi berbasis teknologi ramah lingkungan, 
+          praktik lapangan terpadu, serta kewirausahaan agribisnis untuk mencetak lulusan siap kerja dan berdaya saing.
+        </p>
+        <div class="hero-actions">
+          <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+            <i class="fa-solid fa-user-plus"></i> Pendaftaran Mahasiswa Baru
+          </a>
+          <a href="#prodi" class="btn btn-outline-light btn-lg">
+            Jelajahi Program Studi
+          </a>
+        </div>
+      </div>
+
+      <!-- Kartu Sorotan di Sisi Kanan Hero -->
+      <div class="hero-card fade-up">
+        <div class="hero-card-header">
+          <span class="status-dot"></span> Penerimaan Mahasiswa Baru T.A. 2026/2027
+        </div>
+        <h3>Kenapa Memilih Faperta UPMI?</h3>
+        <ul class="hero-checklist">
+          <li>
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <strong>Kurikulum Outcome-Based Education (OBE)</strong>
+              <span>Selaras dengan kebutuhan industri perkebunan & pangan.</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <strong>Kebun Percobaan & Lab Terpadu</strong>
+              <span>Praktikum langsung budidaya, analisis tanah, dan proteksi tanaman.</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <strong>Beasiswa & Program Merdeka Belajar</strong>
+              <span>Kesempatan hibah penelitian mahasiswa dan magang industri.</span>
+            </div>
+          </li>
+        </ul>
+        <a href="#fasilitas" class="hero-card-link">
+          Lihat Fasilitas Praktikum <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bar Statistik Fakultas -->
+    <div class="container">
+      <div class="stats-bar fade-up">
+        <div class="stat-item">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-label">Program Studi Terakreditasi</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Mitra Industri & Perkebunan</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="92">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Lulusan Terserap & Wirausaha</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="4">0</span>
+          <span class="stat-label">Laboratorium & Lahan Riset</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROFIL & VISI MISI ================= -->
+  <section class="section" id="profil">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Profil Fakultas</span>
+        <h2>Dedikasi untuk Pengembangan Ilmu Pertanian Tropis</h2>
+        <p>
+          Berlandaskan nilai pengabdian dan pembinaan masyarakat, Fakultas Pertanian UPMI hadir sebagai pusat pendidikan, 
+          penelitian terapan, dan pemberdayaan petani di Sumatera Utara.
+        </p>
+      </div>
+
+      <div class="profil-grid">
+        <div class="profil-box visi-box fade-up">
+          <div class="icon-circle">
+            <i class="fa-solid fa-bullseye"></i>
+          </div>
+          <h3>Visi Fakultas</h3>
+          <p>
+            “Menjadi Fakultas Pertanian berdaya saing global yang menghasilkan lulusan berbasis Agro-teknopreneur 
+            khususnya di Perkebunan kelapa sawit dan sektor pertanian terkait, keunggulan intelektual, 
+            serta kontribusi pada keadilan sosial masyarakat.”
+          </p>
+        </div>
+
+        <div class="profil-box misi-box fade-up">
+          <div class="icon-circle">
+            <i class="fa-solid fa-compass"></i>
+          </div>
+          <h3>Misi Utama</h3>
+          <ul class="misi-list">
+            <li>Menyelenggarakan pendidikan pertanian yang berkualitas, adaptif, dan inovatif berbasis kelapa sawit teknologi tepat guna, dan pembelajaran berpusat pada mahasiswa.</li>
+            <li>Menghasilkan lulusan yang kompeten, berdaya saing nasional dan internasional, berkarakter technopreneur, memiliki kemampuan kepemimpinan, etika akademik, dan perspektif global dalam pembangunan pertanian berkelanjutan.</li>
+            <li>Mengembangkan dan memfasilitasi inovasi bisnis, teknologi pertanian, dan kewirausahaan agroindustri kelapa sawit, guna meningkatkan kesejahteraan masyarakat, daya saing industri, dan kontribusi nyata bagi pembangunan daerah dan nasional.</li>
+            <li>Membangun dan memperluas jejaring kerjasama nasional dan internasional dengan perguruan tinggi, lembaga riset, pemerintah, asosiasi kelapa sawit, dan industri perkebunan untuk memperkuat pendidikan, penelitian, sertifikasi kompetensi, dan penyerapan lulusan.</li>
+            <li>Mendorong dan melaksanakan penelitian inovatif, dan terapan di bidang agroteknologi, perkebunan kelapa sawit, keberlanjutan lingkungan, dan kebutuhan masyarakat. </li>
+            <li>Mengintegrasikan pendidikan, penelitian, dan pengabdian kepada masyarakat secara multidisiplin dalam pengelolaan perkebunan kelapa sawit berkelanjutan, ketahanan pangan, dan penguatan kapasitas petani serta pelaku industri pertanian. </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROGRAM STUDI (INTERACTIVE TABS) ================= -->
+  <section class="section section-tinted" id="prodi">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Akademik</span>
+        <h2>Pilihan Program Studi Unggulan</h2>
+        <p>Pilih program studi untuk melihat kompetensi lulusan, fokus keilmuan, dan prospek karier.</p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="prodi-tabs fade-up" role="tablist">
+        <button class="tab-btn active" data-tab="agroteknologi" role="tab" aria-selected="true">
+          <i class="fa-solid fa-wheat-awn"></i> S1 Agroteknologi
+        </button>
+        <button class="tab-btn" data-tab="agribisnis" role="tab" aria-selected="false">
+          <i class="fa-solid fa-chart-line"></i> S1 Agribisnis
+        </button>
+      </div>
+
+      <!-- Tab Content 1: Agroteknologi -->
+      <div class="prodi-panel active fade-up" id="tab-agroteknologi">
+        <div class="prodi-card">
+          <div class="prodi-info">
+            <div class="prodi-badges">
+              <span class="badge-army">Gelar: Sarjana Pertanian (S.P.)</span>
+              <span class="badge-outline">Masa Studi: 8 Semester</span>
+            </div>
+            <h3>Program Studi S1 Agroteknologi</h3>
+            <p>
+              Mempelajari penguasaan teknologi produksi tanaman secara berkelanjutan, mulai dari pemuliaan tanaman, 
+              pengelolaan kesuburan tanah, pengendalian hama dan penyakit terpadu, hingga pertanian presisi (*smart farming*).
+            </p>
+            <div class="prodi-highlights">
+              <div>
+                <h4><i class="fa-solid fa-microscope"></i> Fokus Kompetensi</h4>
+                <ul>
+                  <li>Agronomi & Hortikultura Tropis</li>
+                  <li>Ilmu Tanah & Konservasi Lahan</li>
+                  <li>Proteksi Tanaman & Bioteknologi</li>
+                </ul>
+              </div>
+              <div>
+                <h4><i class="fa-solid fa-briefcase"></i> Prospek Karier</h4>
+                <ul>
+                  <li>Asisten Kebun / Manajer Perkebunan</li>
+                  <li>Peneliti & Konsultan Agronomi</li>
+                  <li>Quality Control Industri Benih & Pupuk</li>
+                </ul>
+              </div>
+            </div>
+            <div class="prodi-footer-actions">
+              <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-army">Daftar Prodi Ini</a>
+              <a href="#kurikulum" class="btn btn-outline-army">Unduh Sebaran Mata Kuliah</a>
+            </div>
+          </div>
+          <div class="prodi-visual">
+            <div class="visual-box">
+              <i class="fa-solid fa-seedling visual-big-icon"></i>
+              <h4>Riset Budidaya & Lahan</h4>
+              <p>70% pembelajaran diperkuat dengan praktikum laboratorium dan observasi langsung di kebun percobaan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content 2: Agribisnis -->
+      <div class="prodi-panel" id="tab-agribisnis">
+        <div class="prodi-card">
+          <div class="prodi-info">
+            <div class="prodi-badges">
+              <span class="badge-army">Gelar: Sarjana Pertanian (S.P.)</span>
+              <span class="badge-outline">Masa Studi: 8 Semester</span>
+            </div>
+            <h3>Program Studi S1 Agribisnis</h3>
+            <p>
+              Mengintegrasikan ilmu pertanian dengan manajemen bisnis modern, ekonomi sumber daya, rantai pasok (*supply chain*), 
+              pemasaran digital produk pertanian, serta pemberdayaan kelembagaan petani.
+            </p>
+            <div class="prodi-highlights">
+              <div>
+                <h4><i class="fa-solid fa-coins"></i> Fokus Kompetensi</h4>
+                <ul>
+                  <li>Manajemen Usaha & Keuangan Agribisnis</li>
+                  <li>Rantai Pasok & Pemasaran Hasil Tani</li>
+                  <li>Penyuluhan & Sosiologi Pedesaan</li>
+                </ul>
+              </div>
+              <div>
+                <h4><i class="fa-solid fa-briefcase"></i> Prospek Karier</h4>
+                <ul>
+                  <li>Wirausahawan / Agropreneur Mandiri</li>
+                  <li>Analis Kredit Agribisnis Perbankan</li>
+                  <li>Manajer Rantai Pasok & Ekspor Pangan</li>
+                </ul>
+              </div>
+            </div>
+            <div class="prodi-footer-actions">
+              <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-army">Daftar Prodi Ini</a>
+              <a href="#kurikulum" class="btn btn-outline-army">Unduh Sebaran Mata Kuliah</a>
+            </div>
+          </div>
+          <div class="prodi-visual">
+            <div class="visual-box">
+              <i class="fa-solid fa-hand-holding-dollar visual-big-icon"></i>
+              <h4>Inovasi Bisnis Pangan</h4>
+              <p>Mahasiswa dibekali inkubasi bisnis pertanian dan studi kasus kemitraan bersama pelaku industri agribisnis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FASILITAS & LABORATORIUM ================= -->
+  <section class="section" id="fasilitas">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Sarana & Prasarana</span>
+        <h2>Fasilitas Akademik & Laboratorium</h2>
+        <p>Menunjang kegiatan praktikum mahasiswa serta riset terapan dosen di bidang pertanian.</p>
+      </div>
+
+      <div class="fasilitas-grid">
+        <article class="fasilitas-card fade-up">
+          <div class="fasilitas-icon"><i class="fa-solid fa-flask"></i></div>
+          <h3>Lab. Ilmu Tanah & Agronomi</h3>
+          <p>Fasilitas pengujian unsur hara tanah, analisis kualitas pupuk organik, dan uji daya kecambah benih unggul.</p>
+        </article>
+
+        <article class="fasilitas-card fade-up">
+          <div class="fasilitas-icon"><i class="fa-solid fa-bug-slash"></i></div>
+          <h3>Lab. Proteksi Tanaman</h3>
+          <p>Identifikasi organisme pengganggu tanaman (OPT), kultur mikroba hayati, dan pengendalian hama terpadu.</p>
+        </article>
+
+        <article class="fasilitas-card fade-up">
+          <div class="fasilitas-icon"><i class="fa-solid fa-tractor"></i></div>
+          <h3>Kebun Percobaan & Greenhouse</h3>
+          <p>Lahan praktik budidaya tanaman pangan, hortikultura, hidroponik, serta pembibitan komoditas perkebunan.</p>
+        </article>
+
+        <article class="fasilitas-card fade-up">
+          <div class="fasilitas-icon"><i class="fa-solid fa-laptop-file"></i></div>
+          <h3>Studio Agribisnis & Perpustakaan</h3>
+          <p>Akses repositori skripsi, jurnal ilmiah terakreditasi, serta ruang simulasi perencanaan bisnis pertanian.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BERITA & AGENDA TERBARU ================= -->
+  <section class="section section-tinted" id="berita">
+    <div class="container">
+      <div class="section-header-flex fade-up">
+        <div>
+          <span class="section-tag">Kabar Fakultas</span>
+          <h2>Berita & Kegiatan Terkini</h2>
+        </div>
+        <a href="berita.html" class="btn btn-outline-army">Lihat Semua Berita</a>
+      </div>
+
+      <div class="berita-grid">
+        <!-- Berita 1 -->
+        <article class="berita-card fade-up" data-category="akademik">
+          <a href="berita/akademik/workshop-kurikulum-obe.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-akademik-obe.jpg" alt="Workshop OBE Berdampak UPMI Medan" loading="lazy" />
+            <span class="berita-cat">Akademik</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 07 Desember 2026</span>
+            <h3>
+              <a href="berita/akademik/workshop-kurikulum-obe.html">Workshop OBE Berdampak UPMI Medan: Dari Pemetaan Kurikulum Hingga Pengukuran Capaian Pembelajaran Lulusan</a>
+            </h3>
+            <p>UPMI Medan memperkuat pemahaman dan implementasi kurikulum berbasis capaian pembelajaran (OBE) bersama narasumber nasional di Aula Kampus 3.</p>
+            <a href="berita/akademik/workshop-kurikulum-obe.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Berita 2 -->
+        <article class="berita-card fade-up" data-category="pengabdian">
+          <a href="berita/pengabdian/pelepasan-tim-hibah-aksara-upmi.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-pengabdian-aksara.jpg" alt="Rektor UPMI Medan Lepas Tim Pelaksana Program Hibah Mahasiswa Berdampak (AKSARA)" loading="lazy" />
+            <span class="berita-cat">Pengabdian</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 23 Oktober 2026</span>
+            <h3>
+              <a href="berita/pengabdian/pelepasan-tim-hibah-aksara-upmi.html">Rektor UPMI Medan Lepas Tim Pelaksana Program Hibah Mahasiswa Berdampak (AKSARA), Dorong Pemberdayaan Petani melalui Inovasi dan Digitalisasi Pertanian</a>
+            </h3>
+            <p>Program kolaborasi lintas prodi di Desa Besar II Terjun, Serdang Bedagai ini berfokus pada pemanfaatan pupuk Kasgotchar serta digitalisasi usahatani berkelanjutan.</p>
+            <a href="berita/pengabdian/pelepasan-tim-hibah-aksara-upmi.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Berita 3 -->
+        <article class="berita-card fade-up" data-category="prestasi">
+          <a href="berita/prestasi/12-dosen-upmi-meraih-dana-hibah-2026.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-prestasi-1.jpg" alt="12 Dosen UPMI Medan Berhasil Meraih Dana Hibah Program Penelitian dan Pengabdian kepada Masyarakat Tahun 2026" loading="lazy" />
+            <span class="berita-cat">Prestasi</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 5 Juni 2026</span>
+            <h3>
+              <a href="berita/prestasi/12-dosen-upmi-meraih-dana-hibah-2026.html">12 Dosen UPMI Medan Berhasil Meraih Dana Hibah Program Penelitian dan Pengabdian kepada Masyarakat Tahun 2026</a>
+            </h3>
+            <p>Sebanyak 12 dosen UPMI Medan—termasuk dosen Fakultas Pertanian—memperoleh pendanaan Hibah BIMA Tahun Anggaran 2026 untuk penguatan riset dan pengabdian masyarakat.</p>
+            <a href="berita/prestasi/12-dosen-upmi-meraih-dana-hibah-2026.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CALL TO ACTION PMB ================= -->
+  <section class="cta-pmb" id="pmb">
+    <div class="container cta-pmb-inner fade-up">
+      <div class="cta-pmb-text">
+        <span class="badge-gold-soft">Penerimaan Mahasiswa Baru</span>
+        <h2>Siap Menjadi Bagian dari Generasi Inovator Pertanian?</h2>
+        <p>Dapatkan informasi jalur pendaftaran, rincian biaya pendidikan, dan program beasiswa Fakultas Pertanian UPMI.</p>
+      </div>
+      <div class="cta-pmb-actions">
+        <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener" class="btn btn-gold btn-lg">
+          Daftar Online Sekarang
+        </a>
+        <a href="#kontak" class="btn btn-outline-light btn-lg">
+          Konsultasi Admin PMB
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="kontak">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand footer-brand">
+            <img src="assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+            <div class="brand-text">
+                <span class="brand-title">FAKULTAS PERTANIAN</span>
+                <span class="brand-subtitle">UPMI Medan</span>
+            </div>
+        </div>
+        <p class="footer-desc">
+          Mencetak sarjana pertanian yang kompeten, berintegritas, dan mampu menciptakan solusi nyata bagi sektor agrikultur dan pangan.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/upmimedanofficial/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/p/Upmi-Medanofficial-61572258009393/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/@upmimedannofficial" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@upmimedanofficial" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Program Studi</h4>
+        <ul>
+          <li><a href="#prodi">S1 Agroteknologi</a></li>
+          <li><a href="#prodi">S1 Agribisnis</a></li>
+          <li><a href="#kurikulum">Kalender Akademik</a></li>
+          <li><a href="#fasilitas">Kebun Percobaan & Lab</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Layanan Digital</h4>
+        <ul>
+          <li><a href="https://dashboard.upmimedan.ac.id/mahasiswa/login">Sistem Informasi Akademik</a></li>
+          <li><a href="#elearning">E-Learning UPMI</a></li>
+          <li><a href="#jurnal">Jurnal Ilmiah Pertanian</a></li>
+          <li><a href="#tracer">Tracer Study Alumni</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak Fakultas</h4>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus I:</strong> Jl. Teladan No. 15, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20217 — 
+              <a href="https://maps.app.goo.gl/xDyAohk98eztLFNKA" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus II:</strong> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang, Sumatera Utara 20149 — 
+              <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus III:</strong> Jl. Teladan No. 21, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20214 — 
+              <a href="https://maps.app.goo.gl/xAySPYG81AcNcwAj9" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <a href="https://wa.me/6283197892765">+62 831-9789-2765</a> &middot; 
+              <a href="https://wa.me/6285361448416">+62 853-6144-8416</a> &middot; 
+              <a href="https://wa.me/6281397013663">+62 813-9701-3663</a> &middot; 
+              <a href="https://wa.me/6281375101017">+62 813-7510-1017</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+            </div>
+          </li>
+          <li><i class="fa-regular fa-clock"></i> Senin – Sabtu: 08.00 – 17.00 WIB</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Fakultas Pertanian — Universitas Pembinaan Masyarakat Indonesia (UPMI). Hak Cipta Dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tombol Kembali ke Atas (Nyaman untuk Pengguna Mobile) -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- File JavaScript Terpisah -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>

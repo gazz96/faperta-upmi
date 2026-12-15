@@ -1,0 +1,53 @@
+# ==========================================================================
+# 1. BLOKIR DIRECTORY BROWSING (Mencegah isi folder diakses publik)
+# ==========================================================================
+Options -Indexes
+
+# ==========================================================================
+# 2. BLOKIR AKSES KE FILE TERSEMBUNYI & SENSITIF (.git, .htaccess, .env)
+# ==========================================================================
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "\.(bak|config|sql|log|sh|inc|swp|dist)$">
+    Require all denied
+</FilesMatch>
+
+# ==========================================================================
+# 3. PAKSA PENGGUNAAN HTTPS (SSL)
+# ==========================================================================
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # RewriteCond %{HTTPS} off
+    # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# ==========================================================================
+# 4. HTTP SECURITY HEADERS (Anti-Clickjacking, XSS & MIME Sniffing)
+# ==========================================================================
+<IfModule mod_headers.c>
+    # Mencegah website ditampilkan di dalam iframe situs lain (Anti-Clickjacking)
+    Header always set X-Frame-Options "SAMEORIGIN"
+
+    # Mencegah browser menebak tipe file secara sembarangan (Anti-MIME Sniffing)
+    Header always set X-Content-Type-Options "nosniff"
+
+    # Membatasi informasi referrer yang dikirim saat pengguna klik tautan luar
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+    # Membatasi akses fitur perangkat keras browser (kamera, mikrofon, lokasi)
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
+    # Content Security Policy (Mengizinkan aset lokal, Google Fonts, & Font Awesome)
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self';"
+</IfModule>
+
+# ==========================================================================
+# 5. PROTEKSI HOTLINKING GAMBAR (Mencegah situs lain mencuri bandwidth aset)
+# ==========================================================================
+<IfModule mod_rewrite.c>
+    RewriteCond %{HTTP_REFERER} !^$
+    RewriteCond %{HTTP_REFERER} !^https?://(www\.)?upmi\.ac\.id [NC]
+    RewriteRule \.(jpg|jpeg|png|gif|webp|svg)$ - [F,NC,L]
+</IfModule>

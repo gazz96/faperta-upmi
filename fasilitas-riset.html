@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fasilitas Laboratorium, Kebun Percobaan, Penelitian, dan Pengabdian Masyarakat Fakultas Pertanian UPMI Medan." />
+  <title>Fasilitas & Riset | Fakultas Pertanian UPMI</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  
+  <!-- Favicon Logo -->
+  <link rel="icon" type="image/png" href="assets/img/logo-upmi-4.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- File CSS Terpisah -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span><i class="fa-solid fa-location-dot"></i>
+          <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer"> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang 20149 </a>
+        </span>
+        <span class="hide-mobile"><i class="fa-solid fa-envelope"></i> 
+          <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+        </span>
+      </div>
+      <div class="topbar-links">
+        <a href="https://dashboard.upmimedan.ac.id/mahasiswa/login">SIAKAD</a>
+        <a href="#elearning">E-Learning</a>
+        <a href="#jurnal-ojs">Jurnal OJS</a>
+        <a href="index.html">Portal Faperta</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER & NAVBAR ================= -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">FAKULTAS PERTANIAN</span>
+          <span class="brand-subtitle">Universitas Pembinaan Masyarakat Indonesia</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu Navigasi" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+
+          <li class="nav-item-dropdown">
+            <a href="profil.html" class="nav-link dropdown-trigger">
+              Profil <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="profil.html#sambutan-sejarah">Sambutan & Sejarah</a></li>
+              <li><a href="profil.html#visi-misi">Visi, Misi & Tujuan</a></li>
+              <li><a href="profil.html#pimpinan">Pimpinan & Struktur</a></li>
+              <li><a href="profil.html#akreditasi">Akreditasi & Mutu</a></li>
+              <li><a href="profil.html#mitra">Kerja Sama Mitra</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item-dropdown">
+            <a href="index.html#prodi" class="nav-link dropdown-trigger">
+              Program Studi <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="prodi-agroteknologi.html">S1 Agroteknologi</a></li>
+              <li><a href="prodi-agribisnis.html">S1 Agribisnis</a></li>
+            </ul>
+          </li>
+
+          <li><a href="fasilitas-riset.html" class="nav-link active">Fasilitas & Riset</a></li>
+          <li><a href="berita.html" class="nav-link">Berita & Agenda</a></li>
+          <li class="nav-cta-wrapper">
+            <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Daftar PMB</a>
+          </li>
+
+          <!-- Tombol Pengalih Bahasa ID / EN (Responsif Desktop & Mobile) -->
+          <li class="nav-lang-wrapper">
+            <div class="lang-switcher" aria-label="Pilih Bahasa">
+              <a href="fasilitas-riset.html" class="lang-btn active">ID</a>
+              <span class="lang-divider">|</span>
+              <a href="en/fasilitas-riset.html" class="lang-btn">EN</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="page-hero">
+    <div class="hero-pattern"></div>
+    <div class="container page-hero-inner fade-up">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>/</span>
+        <span class="current">Fasilitas & Riset</span>
+      </nav>
+
+      <div class="page-hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-flask-vial"></i> Sarana Praktikum & Tridharma</span>
+        <h1>Fasilitas Akademik, Penelitian & Pengabdian</h1>
+        <p>
+          Dukungan laboratorium terpadu, kebun percobaan, serta pusat inovasi riset untuk menunjang pembelajaran 
+          berbasis praktik dan pengembangan solusi pertanian berkelanjutan.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STICKY SUB-NAVIGASI ================= -->
+  <div class="subnav-wrapper">
+    <div class="container">
+      <div class="subnav-scroll">
+        <a href="#laboratorium" class="subnav-link">Laboratorium & Lahan</a>
+        <a href="#penelitian" class="subnav-link">Penelitian & Inovasi</a>
+        <a href="#pengabdian" class="subnav-link">Desa Binaan</a>
+        <a href="#jurnal-ojs" class="subnav-link">Jurnal Ilmiah (OJS)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 1. LABORATORIUM & KEBUN PERCOBAAN ================= -->
+  <section class="section" id="laboratorium">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Sarana Praktikum</span>
+        <h2>Laboratorium & Lahan Percobaan</h2>
+        <p>Klik tombol detail pada masing-masing fasilitas untuk melihat spesifikasi peralatan dan kegiatan praktikum.</p>
+      </div>
+
+      <!-- Filter Kategori Fasilitas -->
+      <div class="semester-filter-bar fade-up" role="tablist">
+        <button class="sem-btn fas-filter-btn active" data-fas="all">Semua Fasilitas</button>
+        <button class="sem-btn fas-filter-btn" data-fas="laboratorium">Laboratorium</button>
+        <button class="sem-btn fas-filter-btn" data-fas="lahan">Kebun & Greenhouse</button>
+        <button class="sem-btn fas-filter-btn" data-fas="penunjang">Studio & Perpustakaan</button>
+      </div>
+
+      <div class="fasilitas-detail-grid" id="fasilitasDetailGrid">
+        <!-- Item 1 -->
+        <article class="fas-box fade-up" data-fas="laboratorium">
+          <div class="fas-banner bg-army-1">
+            <span class="fas-badge">Laboratorium</span>
+            <i class="fa-solid fa-flask"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Laboratorium Ilmu Tanah & Kesuburan Lahan</h3>
+            <p>Digunakan untuk praktikum analisis sifat fisik dan kimia tanah, pengukuran pH, kadar C-organik, serta formulasi pupuk.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Laboratorium Ilmu Tanah & Kesuburan Lahan"
+              data-cat="Laboratorium Utama"
+              data-desc="Menunjang mata kuliah Dasar-Dasar Ilmu Tanah, Kesuburan Tanah & Pemupukan, serta penelitian tugas akhir mahasiswa S1 Agroteknologi."
+              data-specs="pH Meter Digital & EC Meter|Spektrofotometer & Alat Uji Unsur Hara (N, P, K)|Oven Pengering Sampel Tanah & Timbangan Analitik|Perangkat Pengambilan Sampel Tanah Utuh (Ring Sample)">
+              Lihat Detail & Peralatan <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="fas-box fade-up" data-fas="laboratorium">
+          <div class="fas-banner bg-army-2">
+            <span class="fas-badge">Laboratorium</span>
+            <i class="fa-solid fa-bug-slash"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Laboratorium Proteksi Tanaman & Mikrobiologi</h3>
+            <p>Sarana identifikasi hama penyakit tanaman, isolasi cendawan/bakteri antagonis, dan perbanyakan agen pengendali hayati.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Laboratorium Proteksi Tanaman & Mikrobiologi"
+              data-cat="Laboratorium Utama"
+              data-desc="Pusat kegiatan identifikasi Organisme Pengganggu Tanaman (OPT) dan pengembangan biopestisida ramah lingkungan."
+              data-specs="Mikroskop Binokuler & Stereo Pembesaran Tinggi|Laminar Air Flow (LAF) & Autoclave Sterilisasi|Inkubator Kultur Mikroba & Koleksi Insektarium Hama|Alat Uji Efektivitas Pestisida Nabati">
+              Lihat Detail & Peralatan <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="fas-box fade-up" data-fas="lahan">
+          <div class="fas-banner bg-army-3">
+            <span class="fas-badge">Kebun & Greenhouse</span>
+            <i class="fa-solid fa-tractor"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Kebun Percobaan & Rumah Kaca (Greenhouse)</h3>
+            <p>Area lahan praktik budidaya tanaman pangan, hortikultura, instalasi hidroponik NFT, serta pembibitan komoditas perkebunan.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Kebun Percobaan & Rumah Kaca (Greenhouse)"
+              data-cat="Lahan Praktikum Terpadu"
+              data-desc="Digunakan untuk praktikum lapangan Dasar Agronomi, Rancangan Percobaan, Hortikultura, dan riset skripsi mahasiswa."
+              data-specs="Greenhouse Pembibitan & Kultur Tanaman Terkendali|Instalasi Hidroponik NFT & Irigasi Tetes Otomatis|Petak Demplot Tanaman Pangan & Sayuran Tropis|Rumah Kompos & Unit Produksi Pupuk Organik">
+              Lihat Detail & Peralatan <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 4 -->
+        <article class="fas-box fade-up" data-fas="laboratorium">
+          <div class="fas-banner bg-army-1">
+            <span class="fas-badge">Laboratorium</span>
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Laboratorium Agronomi & Teknologi Benih</h3>
+            <p>Fasilitas pengujian daya kecambah benih, vigor bibit, analisis pertumbuhan tanaman, serta kultur jaringan skala laboratorium.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Laboratorium Agronomi & Teknologi Benih"
+              data-cat="Laboratorium Utama"
+              data-desc="Melatih ketelitian mahasiswa dalam sertifikasi mutu benih unggul dan perbanyakan vegetatif tanaman."
+              data-specs="Seed Germinator (Alat Uji Daya Kecambah)|Leaf Area Meter & Klorofil Meter Digital|Ruang Kultur Jaringan & Rak Inkubasi Pencahayaan|Alat Uji Kadar Air Benih & Timbangan Presisi">
+              Lihat Detail & Peralatan <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 5 -->
+        <article class="fas-box fade-up" data-fas="penunjang">
+          <div class="fas-banner bg-army-2">
+            <span class="fas-badge">Studio & Inkubator</span>
+            <i class="fa-solid fa-laptop-file"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Studio Agribisnis & Simulasi Rantai Pasok</h3>
+            <p>Ruang analisis data ekonomi pertanian, perencanaan kelayakan bisnis, desain kemasan produk agroindustri, dan pemasaran digital.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Studio Agribisnis & Simulasi Rantai Pasok"
+              data-cat="Sarana Penunjang S1 Agribisnis"
+              data-desc="Wadah inkubasi wirausaha mahasiswa S1 Agribisnis untuk merancang model bisnis dan pemasaran digital komoditas pertanian."
+              data-specs="Perangkat Lunak Analisis Statistika & Kelayakan Finansial|Mini Studio Foto Produk & Kemasan Agroindustri|Ruang Diskusi Kelompok & Simulasi Negosiasi Bisnis|Akses Database Harga Komoditas Pangan Nasional">
+              Lihat Detail & Peralatan <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 6 -->
+        <article class="fas-box fade-up" data-fas="penunjang">
+          <div class="fas-banner bg-army-3">
+            <span class="fas-badge">Literasi Akademik</span>
+            <i class="fa-solid fa-book-bookmark"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Ruang Baca & Repositori Skripsi Fakultas</h3>
+            <p>Menyediakan koleksi buku teks pertanian, prosiding seminar nasional, skripsi alumni, serta akses e-journal terintegrasi.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Ruang Baca & Repositori Skripsi Fakultas"
+              data-cat="Sarana Penunjang Akademik"
+              data-desc="Mendukung mahasiswa dalam penyusunan proposal penelitian, tinjauan pustaka, dan penulisan artikel ilmiah."
+              data-specs="Koleksi Buku Referensi Agronomi, Ilmu Tanah & Agribisnis|Arsip Tugas Akhir / Skripsi Lulusan Faperta UPMI|Akses Wi-Fi Kampus & Komputer Penelusuran Jurnal|Ruang Baca Nyaman Ber-AC">
+              Lihat Detail & Peralatan <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. PENELITIAN & PRODUK INOVASI ================= -->
+  <section class="section section-tinted" id="penelitian">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Riset Terapan</span>
+        <h2>Fokus Penelitian & Produk Inovasi</h2>
+        <p>Karya penelitian unggulan dosen dan mahasiswa Fakultas Pertanian UPMI yang berorientasi pada efisiensi budidaya dan nilai tambah ekonomi.</p>
+      </div>
+
+      <div class="inovasi-grid">
+        <article class="inovasi-card fade-up">
+          <div class="inovasi-header">
+            <span class="badge-army">Inovasi Pupuk Hayati</span>
+            <span class="inovasi-year">2026</span>
+          </div>
+          <h3>Formulasi Pupuk Organik Cair (POC) & Kompos Bioaktif Limbah Perkebunan</h3>
+          <p>Pemanfaatan tandan kosong kelapa sawit dan limbah hijauan pasar yang diperkaya mikroba pelarut fosfat untuk meningkatkan efisiensi pemupukan.</p>
+          <div class="inovasi-meta">
+            <span><i class="fa-solid fa-user-pen"></i> Tim Riset Prodi S1 Agroteknologi</span>
+          </div>
+        </article>
+
+        <article class="inovasi-card fade-up">
+          <div class="inovasi-header">
+            <span class="badge-army">Smart Farming</span>
+            <span class="inovasi-year">2026</span>
+          </div>
+          <h3>Sistem Irigasi Tetes Otomatis Berbasis Sensor Kelembapan Tanah</h3>
+          <p>Prototipe penyiraman presisi untuk budidaya tanaman hortikultura di lahan terbatas guna menghemat penggunaan air hingga 40%.</p>
+          <div class="inovasi-meta">
+            <span><i class="fa-solid fa-user-pen"></i> Kolaborasi Dosen & Mahasiswa</span>
+          </div>
+        </article>
+
+        <article class="inovasi-card fade-up">
+          <div class="inovasi-header">
+            <span class="badge-army">Model Agribisnis</span>
+            <span class="inovasi-year">2025</span>
+          </div>
+          <h3>Pemetaan Rantai Nilai & Digitalisasi Pemasaran Komoditas Hortikultura</h3>
+          <p>Kajian pemangkasan rantai distribusi hasil panen petani lokal melalui kemitraan langsung dengan pasar ritel dan pelaku UMKM kuliner di Kota Medan.</p>
+          <div class="inovasi-meta">
+            <span><i class="fa-solid fa-user-pen"></i> Tim Riset Prodi S1 Agribisnis</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3. PENGABDIAN MASYARAKAT & DESA BINAAN ================= -->
+  <section class="section" id="pengabdian">
+    <div class="container pengabdian-grid">
+      <div class="pengabdian-content fade-up">
+        <span class="section-tag">Pengabdian Kepada Masyarakat</span>
+        <h2>Pendampingan Desa Binaan & Pemberdayaan Petani</h2>
+        <p>
+          Sesuai dengan jati diri <strong>Universitas Pembinaan Masyarakat Indonesia</strong>, sivitas akademika 
+          Fakultas Pertanian secara rutin turun ke lapangan mendampingi kelompok tani, karang taruna, dan UMKM pengolahan hasil tani.
+        </p>
+        <ul class="misi-list">
+          <li><strong>Klinik Pertanian Keliling:</strong> Konsultasi diagnosis hama penyakit tanaman serta pengujian pH tanah langsung di lahan petani.</li>
+          <li><strong>Pelatihan Hilirisasi & Pengemasan Produk:</strong> Pendampingan sertifikasi P-IRT, pembukuan usaha tani sederhana, dan pemasaran digital.</li>
+          <li><strong>Demplot Pertanian Pekarangan:</strong> Pengembangan budidaya sayuran organik dan hidroponik untuk mendukung ketahanan pangan keluarga.</li>
+        </ul>
+      </div>
+
+      <div class="pengabdian-stats-card fade-up">
+        <h3>Capaian Pengabdian Tridharma</h3>
+        <div class="pengabdian-metric">
+          <strong>12+</strong>
+          <span>Desa & Kelompok Tani Binaan Aktif di Sumatera Utara</span>
+        </div>
+        <div class="pengabdian-metric">
+          <strong>25+</strong>
+          <span>Judul Penelitian & Pengabdian Dosen Terpublikasi per Tahun</span>
+        </div>
+        <div class="pengabdian-metric">
+          <strong>100%</strong>
+          <span>Keterlibatan Mahasiswa melalui KKN Tematik & Hibah Mahasiswa</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. PORTAL JURNAL ILMIAH (OJS) ================= -->
+  <section class="section section-tinted" id="jurnal-ojs">
+    <div class="container">
+      <div class="jurnal-banner fade-up">
+        <div class="jurnal-info">
+          <span class="badge-army">Open Journal Systems (OJS)</span>
+          <h2>Jurnal Ilmiah Pertanian & Agribisnis UPMI</h2>
+          <p>
+            Wadah publikasi hasil penelitian dan kajian ilmiah bagi dosen, peneliti, praktisi pertanian, serta mahasiswa 
+            di bidang agronomi, ilmu tanah, proteksi tanaman, sosial ekonomi pertanian, dan ketahanan pangan.
+          </p>
+          <div class="jurnal-tags">
+            <span><i class="fa-solid fa-check"></i> Peer-Reviewed</span>
+            <span><i class="fa-solid fa-check"></i> Open Access</span>
+            <span><i class="fa-solid fa-check"></i> Terbit 2 Kali Setahun</span>
+          </div>
+        </div>
+        <div class="jurnal-actions">
+          <a href="#portal-ojs" class="btn btn-army btn-lg">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Kunjungi Portal Jurnal OJS
+          </a>
+          <a href="#panduan-penulis" class="btn btn-outline-army">
+            Panduan Penulisan Artikel
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand footer-brand">
+          <img src="assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-title">FAKULTAS PERTANIAN</span>
+            <span class="brand-subtitle">UPMI Medan</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Mencetak sarjana pertanian yang kompeten, berintegritas, dan mampu menciptakan solusi nyata bagi sektor agrikultur dan pangan.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/upmimedanofficial/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/p/Upmi-Medanofficial-61572258009393/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/@upmimedannofficial" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@upmimedanofficial" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Program Studi</h4>
+        <ul>
+          <li><a href="prodi-agroteknologi.html">S1 Agroteknologi</a></li>
+          <li><a href="prodi-agribisnis.html">S1 Agribisnis</a></li>
+          <li><a href="profil.html">Profil Fakultas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Layanan Digital</h4>
+        <ul>
+          <li><a href="https://dashboard.upmimedan.ac.id/mahasiswa/login">Sistem Informasi Akademik</a></li>
+          <li><a href="#elearning">E-Learning UPMI</a></li>
+          <li><a href="#jurnal-ojs">Jurnal Ilmiah Pertanian</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak Fakultas</h4>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus I:</strong> Jl. Teladan No. 15, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20217 — 
+              <a href="https://maps.app.goo.gl/xDyAohk98eztLFNKA" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus II:</strong> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang, Sumatera Utara 20149 — 
+              <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus III:</strong> Jl. Teladan No. 21, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20214 — 
+              <a href="https://maps.app.goo.gl/xAySPYG81AcNcwAj9" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <a href="https://wa.me/6283197892765">+62 831-9789-2765</a> &middot; 
+              <a href="https://wa.me/6285361448416">+62 853-6144-8416</a> &middot; 
+              <a href="https://wa.me/6281397013663">+62 813-9701-3663</a> &middot; 
+              <a href="https://wa.me/6281375101017">+62 813-7510-1017</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+            </div>
+          </li>
+          <li><i class="fa-regular fa-clock"></i> Senin – Sabtu: 08.00 – 17.00 WIB </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Fakultas Pertanian — Universitas Pembinaan Masyarakat Indonesia (UPMI). Hak Cipta Dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL DETAIL FASILITAS ================= -->
+  <div class="modal-overlay" id="fasModal" aria-hidden="true" role="dialog" aria-labelledby="fasModalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeFasModal" aria-label="Tutup Jendela">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="badge-army" id="fasModalCat">Laboratorium</span>
+      <h3 id="fasModalTitle">Nama Laboratorium</h3>
+      <p id="fasModalDesc">Deskripsi lengkap fasilitas.</p>
+      <div class="modal-specs-box">
+        <h4>Fasilitas & Peralatan Utama:</h4>
+        <ul class="misi-list" id="fasModalSpecs"></ul>
+      </div>
+      <div class="modal-footer">
+        <a href="https://upmi.ac.id/alur-pendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Daftar Kuliah di Faperta UPMI</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

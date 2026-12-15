@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Berita, Pengumuman Akademik, dan Agenda Kegiatan Fakultas Pertanian Universitas Pembinaan Masyarakat Indonesia (UPMI)." />
+  <title>Berita & Agenda | Fakultas Pertanian UPMI</title>
+
+  <!-- Favicon Logo -->
+  <link rel="icon" type="image/png" href="assets/img/logo-upmi-4.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- File CSS Terpisah -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span><i class="fa-solid fa-location-dot"></i>
+          <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer"> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang 20149 </a>
+        </span>
+        <span class="hide-mobile"><i class="fa-solid fa-envelope"></i> 
+          <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+        </span>
+      </div>
+      <div class="topbar-links">
+        <a href="https://dashboard.upmimedan.ac.id/mahasiswa/login">SIAKAD</a>
+        <a href="#elearning">E-Learning</a>
+        <a href="#jurnal">Jurnal OJS</a>
+        <a href="index.html">Portal Faperta</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER & NAVBAR ================= -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">FAKULTAS PERTANIAN</span>
+          <span class="brand-subtitle">Universitas Pembinaan Masyarakat Indonesia</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu Navigasi" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+
+          <li class="nav-item-dropdown">
+            <a href="profil.html" class="nav-link dropdown-trigger">
+              Profil <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="profil.html#sambutan-sejarah">Sambutan & Sejarah</a></li>
+              <li><a href="profil.html#visi-misi">Visi, Misi & Tujuan</a></li>
+              <li><a href="profil.html#pimpinan">Pimpinan & Struktur</a></li>
+              <li><a href="profil.html#akreditasi">Akreditasi & Mutu</a></li>
+              <li><a href="profil.html#mitra">Kerja Sama Mitra</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item-dropdown">
+            <a href="index.html#prodi" class="nav-link dropdown-trigger">
+              Program Studi <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="prodi-agroteknologi.html">S1 Agroteknologi</a></li>
+              <li><a href="prodi-agribisnis.html">S1 Agribisnis</a></li>
+            </ul>
+          </li>
+
+          <li><a href="fasilitas-riset.html" class="nav-link">Fasilitas & Riset</a></li>
+          <li><a href="berita.html" class="nav-link active">Berita & Agenda</a></li>
+          <li class="nav-cta-wrapper">
+            <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Daftar PMB</a>
+          </li>
+
+          <!-- Tombol Pengalih Bahasa ID / EN (Responsif Desktop & Mobile) -->
+          <li class="nav-lang-wrapper">
+            <div class="lang-switcher" aria-label="Pilih Bahasa">
+              <a href="berita.html" class="lang-btn active">ID</a>
+              <span class="lang-divider">|</span>
+              <a href="en/berita.html" class="lang-btn">EN</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="page-hero">
+    <div class="hero-pattern"></div>
+    <div class="container page-hero-inner fade-up">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Beranda</a>
+        <span>/</span>
+        <span class="current">Berita & Agenda</span>
+      </nav>
+
+      <div class="page-hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-newspaper"></i> Pusat Informasi & Publikasi</span>
+        <h1>Kabar & Agenda Fakultas Pertanian</h1>
+        <p>
+          Ikuti perkembangan terbaru kegiatan akademik, riset dosen dan mahasiswa, program pengabdian desa binaan, 
+          serta prestasi civitas akademika Fakultas Pertanian UPMI.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DAFTAR BERITA & FILTER ================= -->
+  <section class="section">
+    <div class="container">
+      <!-- Toolbar Filter Kategori, Urutan Tanggal & Pencarian -->
+      <div class="berita-toolbar fade-up">
+        <div class="filter-pills" role="tablist">
+          <button class="sem-btn news-filter-btn active" data-category="all">Semua Kabar</button>
+          <button class="sem-btn news-filter-btn" data-category="akademik">Akademik</button>
+          <button class="sem-btn news-filter-btn" data-category="pengabdian">Pengabdian</button>
+          <button class="sem-btn news-filter-btn" data-category="prestasi">Prestasi</button>
+          <button class="sem-btn news-filter-btn" data-category="riset">Riset & Inovasi</button>
+        </div>
+
+        <div class="berita-search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="search" id="beritaSearch" placeholder="Cari judul berita..." aria-label="Cari judul berita" />
+        </div>
+      </div>
+
+      <!-- Grid Artikel Berita (Diurutkan dari Terbaru ke Terlama via data-date) -->
+      <div class="berita-grid" id="beritaList">
+        <!-- 1. 08 Desember 2026 — Akademik -->
+        <article class="berita-card fade-up" data-category="akademik" data-date="2026-12-08">
+          <a href="berita/akademik/workshop-kurikulum-obe.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-akademik-obe.jpg" alt="Workshop OBE Berdampak UPMI Medan" loading="lazy" />
+            <span class="berita-cat">Akademik</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 08 Desember 2026</span>
+            <h3>
+              <a href="berita/akademik/workshop-kurikulum-obe.html">Workshop OBE Berdampak UPMI Medan: Dari Pemetaan Kurikulum Hingga Pengukuran Capaian Pembelajaran Lulusan</a>
+            </h3>
+            <p>UPMI Medan memperkuat pemahaman dan implementasi kurikulum berbasis capaian pembelajaran (OBE) bersama narasumber nasional di Aula Kampus 3.</p>
+            <a href="berita/akademik/workshop-kurikulum-obe.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- 2. 04 Desember 2026 — Pengabdian -->
+        <article class="berita-card fade-up" data-category="pengabdian" data-date="2026-12-04">
+          <a href="berita/pengabdian/pelepasan-tim-hibah-aksara-upmi.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-pengabdian-aksara.jpg" alt="Rektor UPMI Medan Lepas Tim Pelaksana Program Hibah Mahasiswa Berdampak (AKSARA)" loading="lazy" />
+            <span class="berita-cat">Pengabdian</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 04 Desember 2026</span>
+            <h3>
+              <a href="berita/pengabdian/pelepasan-tim-hibah-aksara-upmi.html">Rektor UPMI Medan Lepas Tim Pelaksana Program Hibah Mahasiswa Berdampak (AKSARA), Dorong Pemberdayaan Petani melalui Inovasi dan Digitalisasi Pertanian</a>
+            </h3>
+            <p>Program kolaborasi lintas prodi di Desa Besar II Terjun, Serdang Bedagai ini berfokus pada pemanfaatan pupuk Kasgotchar serta digitalisasi usahatani berkelanjutan.</p>
+            <a href="berita/pengabdian/pelepasan-tim-hibah-aksara-upmi.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- 3. 28 November 2026 — Pengabdian -->
+        <article class="berita-card fade-up" data-category="pengabdian" data-date="2026-11-28">
+          <a href="berita/pengabdian/pelatihan-pupuk-organik-cair.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-pengabdian-1.jpg" alt="Pelatihan Pembuatan Pupuk Organik Cair di Desa Binaan" loading="lazy" />
+            <span class="berita-cat">Pengabdian</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 28 November 2026</span>
+            <h3>
+              <a href="berita/pengabdian/pelatihan-pupuk-organik-cair.html">Mahasiswa Faperta UPMI Gelar Pelatihan Pembuatan Pupuk Organik Cair di Desa Binaan</a>
+            </h3>
+            <p>Program pendampingan kelompok tani untuk menekan biaya produksi sekaligus menjaga kesuburan lahan pertanian.</p>
+            <a href="berita/pengabdian/pelatihan-pupuk-organik-cair.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- 4. 10 November 2026 — Prestasi -->
+        <article class="berita-card fade-up" data-category="prestasi" data-date="2026-11-10">
+          <a href="berita/prestasi/penghargaan-gagasan-agribisnis.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-prestas-1.jpg" alt="Tim Inovasi Mahasiswa Pertanian UPMI Raih Penghargaan" loading="lazy" />
+            <span class="berita-cat">Prestasi</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 10 November 2026</span>
+            <h3>
+              <a href="berita/prestasi/penghargaan-gagasan-agribisnis.html">Tim Inovasi Mahasiswa Pertanian UPMI Raih Penghargaan Gagasan Agribisnis Berkelanjutan</a>
+            </h3>
+            <p>Inovasi pemanfaatan limbah biomassa pertanian berhasil menarik perhatian dewan juri tingkat wilayah.</p>
+            <a href="berita/prestasi/penghargaan-gagasan-agribisnis.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- 5. 02 November 2026 — Riset & Inovasi -->
+        <article class="berita-card fade-up" data-category="riset" data-date="2026-11-02">
+          <a href="berita/riset-inovasi/sistem-irigasi-tetes-otomatis.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-riset-1.jpg" alt="Uji Coba Sistem Irigasi Tetes Otomatis di Kebun Percobaan" loading="lazy" />
+            <span class="berita-cat">Riset & Inovasi</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 02 November 2026</span>
+            <h3>
+              <a href="berita/riset-inovasi/sistem-irigasi-tetes-otomatis.html">Uji Coba Sistem Irigasi Tetes Otomatis Berbasis Sensor Kelembapan di Kebun Percobaan</a>
+            </h3>
+            <p>Dosen dan mahasiswa S1 Agroteknologi mengembangkan prototipe penyiraman hemat air untuk tanaman hortikultura.</p>
+            <a href="berita/riset-inovasi/sistem-irigasi-tetes-otomatis.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- 6. 24 Oktober 2026 — Akademik -->
+        <article class="berita-card fade-up" data-category="akademik" data-date="2026-10-24">
+          <a href="berita/akademik/kuliah-umum-strategi-ekspor.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-akademik-2.jpg" alt="Kuliah Umum Strategi Ekspor Komoditas Unggulan Sumatera Utara" loading="lazy" />
+            <span class="berita-cat">Akademik</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 24 Oktober 2026</span>
+            <h3>
+              <a href="berita/akademik/kuliah-umum-strategi-ekspor.html">Kuliah Umum Strategi Ekspor Komoditas Unggulan Sumatera Utara bersama Praktisi Agribisnis</a>
+            </h3>
+            <p>Membekali mahasiswa S1 Agribisnis mengenai standar mutu, perizinan karantina, dan rantai pasok pasar global.</p>
+            <a href="berita/akademik/kuliah-umum-strategi-ekspor.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- 7. 15 Oktober 2026 — Pengabdian -->
+        <article class="berita-card fade-up" data-category="pengabdian" data-date="2026-10-15">
+          <a href="berita/pengabdian/kunjungan-lapangan-hidroponik.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-pengabdian-2.jpg" alt="Kunjungan Lapangan & Pengenalan Teknik Hidroponik bagi Siswa SMK" loading="lazy" />
+            <span class="berita-cat">Pengabdian</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 15 Oktober 2026</span>
+            <h3>
+              <a href="berita/pengabdian/kunjungan-lapangan-hidroponik.html">Kunjungan Lapangan & Pengenalan Teknik Hidroponik bagi Siswa SMK Pertanian</a>
+            </h3>
+            <p>Fakultas Pertanian UPMI membuka ruang edukasi budidaya modern bagi generasi muda calon mahasiswa pertanian.</p>
+            <a href="berita/pengabdian/kunjungan-lapangan-hidroponik.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- 10 November 2026 Berita Akademik: Bimtek Penyusunan Kurikulum OBE oleh LLDIKTI Wilayah I -->
+        <article class="berita-card fade-up" data-category="akademik" data-date="2026-11-10">
+          <a href="berita/akademik/bimtek-penyusunan-kurikulum-obe-lldikti-1.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-akademik-bimtek-obe-lldikti.jpg" alt="UPMI Medan Jadi Tuan Rumah Bimbingan Teknis Penyusunan Kurikulum Berbasis OBE oleh LLDIKTI Wilayah I" loading="lazy" />
+            <span class="berita-cat">Akademik</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 10 November 2026</span>
+            <h3>
+              <a href="berita/akademik/bimtek-penyusunan-kurikulum-obe-lldikti-1.html">UPMI Medan Jadi Tuan Rumah Bimbingan Teknis Penyusunan Kurikulum Berbasis OBE oleh LLDIKTI Wilayah I</a>
+            </h3>
+            <p>UPMI Medan dipercaya LLDIKTI Wilayah I menjadi tuan rumah Bimtek Penyusunan Kurikulum Berbasis Outcome Based Education (OBE) pada 10–11 November 2026.</p>
+            <a href="berita/akademik/bimtek-penyusunan-kurikulum-obe-lldikti-1.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- 21 Juli 2026 Berita Akademik: Kerja Sama UPMI Medan dengan UTU dan UNIDA -->
+        <article class="berita-card fade-up" data-category="akademik" data-date="2026-07-21">
+          <a href="berita/akademik/kerja-sama-upmi-utu-unida.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-akademik-kerjasama-aceh.jpg" alt="UPMI Medan Jalin Kerja Sama dengan UTU dan Universitas Iskandar Muda" loading="lazy" />
+            <span class="berita-cat">Akademik</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 21 Juli 2026</span>
+            <h3>
+              <a href="berita/akademik/kerja-sama-upmi-utu-unida.html">UPMI Medan Jalin Kerja Sama dengan UTU dan Universitas Iskandar Muda, Perkuat Kolaborasi Pendidikan dan Riset</a>
+            </h3>
+            <p>UPMI Medan dan Fakultas Pertanian menandatangani MoU serta MoA bersama UTU Meulaboh dan UNIDA Banda Aceh untuk kolaborasi riset, magang, dan pengembangan akademik.</p>
+            <a href="berita/akademik/kerja-sama-upmi-utu-unida.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- 8. 05 Juni 2026 — Prestasi -->
+        <article class="berita-card fade-up" data-category="prestasi" data-date="2026-06-05">
+          <a href="berita/prestasi/12-dosen-upmi-meraih-dana-hibah-2026.html" class="berita-thumb">
+            <img src="assets/img/berita/berita-prestasi-1.jpg" alt="12 Dosen UPMI Medan Berhasil Meraih Dana Hibah Program Penelitian dan Pengabdian kepada Masyarakat Tahun 2026" loading="lazy" />
+            <span class="berita-cat">Prestasi</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 05 Juni 2026</span>
+            <h3>
+              <a href="berita/prestasi/12-dosen-upmi-meraih-dana-hibah-2026.html">12 Dosen UPMI Medan Berhasil Meraih Dana Hibah Program Penelitian dan Pengabdian kepada Masyarakat Tahun 2026</a>
+            </h3>
+            <p>Sebanyak 12 dosen UPMI Medan memperoleh pendanaan Hibah BIMA Tahun Anggaran 2026 untuk penguatan riset dan pengabdian kepada masyarakat.</p>
+            <a href="berita/prestasi/12-dosen-upmi-meraih-dana-hibah-2026.html" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Pesan jika pencarian tidak ditemukan -->
+      <div class="empty-search-msg" id="emptyBeritaMsg" hidden>
+        <i class="fa-regular fa-folder-open"></i>
+        <p>Tidak ada berita yang sesuai dengan kata kunci atau kategori tersebut.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AGENDA KEGIATAN MENDATANG ================= -->
+  <section class="section section-tinted" id="agenda">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Kalender Kegiatan</span>
+        <h2>Agenda Fakultas Mendatang</h2>
+        <p>Jadwal seminar, pendaftaran ujian tugas akhir, dan kegiatan kemahasiswaan Fakultas Pertanian UPMI.</p>
+      </div>
+
+      <div class="agenda-grid">
+        <div class="agenda-card fade-up">
+          <div class="agenda-date-box">
+            <span class="agenda-day">12</span>
+            <span class="agenda-month">DES 2026</span>
+          </div>
+          <div class="agenda-info">
+            <span class="agenda-tag">Seminar Nasional</span>
+            <h3>Seminar Nasional Ketahanan Pangan & Pertanian Berkelanjutan</h3>
+            <p><i class="fa-regular fa-clock"></i> 09.00 WIB – Selesai &nbsp;|&nbsp; <i class="fa-solid fa-location-dot"></i> Aula Kampus UPMI Medan</p>
+          </div>
+        </div>
+
+        <div class="agenda-card fade-up">
+          <div class="agenda-date-box">
+            <span class="agenda-day">18</span>
+            <span class="agenda-month">DES 2026</span>
+          </div>
+          <div class="agenda-info">
+            <span class="agenda-tag">Akademik</span>
+            <h3>Batas Akhir Pendaftaran Seminar Proposal & Sidang Skripsi Gelombang II</h3>
+            <p><i class="fa-regular fa-clock"></i> 08.00 – 16.00 WIB &nbsp;|&nbsp; <i class="fa-solid fa-location-dot"></i> Tata Usaha Faperta</p>
+          </div>
+        </div>
+
+        <div class="agenda-card fade-up">
+          <div class="agenda-date-box">
+            <span class="agenda-day">09</span>
+            <span class="agenda-month">JAN 2027</span>
+          </div>
+          <div class="agenda-info">
+            <span class="agenda-tag">Praktikum Lapangan</span>
+            <h3>Kunjungan Industri Perkebunan & Pabrik Pengolahan Kelapa Sawit</h3>
+            <p><i class="fa-regular fa-clock"></i> 07.30 WIB &nbsp;|&nbsp; <i class="fa-solid fa-location-dot"></i> Mahasiswa Semester 5</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand footer-brand">
+          <img src="assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-title">FAKULTAS PERTANIAN</span>
+            <span class="brand-subtitle">UPMI Medan</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Mencetak sarjana pertanian yang kompeten, berintegritas, dan mampu menciptakan solusi nyata bagi sektor agrikultur dan pangan.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/upmimedanofficial/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/p/Upmi-Medanofficial-61572258009393/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/@upmimedannofficial" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@upmimedanofficial" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Program Studi</h4>
+        <ul>
+          <li><a href="prodi-agroteknologi.html">S1 Agroteknologi</a></li>
+          <li><a href="prodi-agribisnis.html">S1 Agribisnis</a></li>
+          <li><a href="berita.html">Berita & Agenda</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Layanan Digital</h4>
+        <ul>
+          <li><a href="https://dashboard.upmimedan.ac.id/mahasiswa/login">Sistem Informasi Akademik</a></li>
+          <li><a href="#elearning">E-Learning UPMI</a></li>
+          <li><a href="#jurnal">Jurnal Ilmiah Pertanian</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak Fakultas</h4>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus I:</strong> Jl. Teladan No. 15, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20217 — 
+              <a href="https://maps.app.goo.gl/xDyAohk98eztLFNKA" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus II:</strong> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang, Sumatera Utara 20149 — 
+              <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus III:</strong> Jl. Teladan No. 21, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20214 — 
+              <a href="https://maps.app.goo.gl/xAySPYG81AcNcwAj9" target="_blank" rel="noopener noreferrer">Peta</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <a href="https://wa.me/6283197892765">+62 831-9789-2765</a> &middot; 
+              <a href="https://wa.me/6285361448416">+62 853-6144-8416</a> &middot; 
+              <a href="https://wa.me/6281397013663">+62 813-9701-3663</a> &middot; 
+              <a href="https://wa.me/6281375101017">+62 813-7510-1017</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+            </div>
+          </li>
+          <li><i class="fa-regular fa-clock"></i> Senin – Sabtu: 08.00 – 17.00 WIB</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Fakultas Pertanian — Universitas Pembinaan Masyarakat Indonesia (UPMI). Hak Cipta Dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Kembali ke atas">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
