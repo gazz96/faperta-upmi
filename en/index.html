@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Website of the Faculty of Agriculture, Universitas Pembinaan Masyarakat Indonesia (UPMI) Medan - Shaping Sustainable Agriculture and Modern Agribusiness Innovators." />
+  <title>Faculty of Agriculture | Universitas Pembinaan Masyarakat Indonesia (UPMI)</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  
+  <!-- Google Fonts: Plus Jakarta Sans (Comfortable to read on Desktop & Mobile) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Separate CSS File -->
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" type="image/png" href="../assets/img/logo-upmi-4.png" />
+</head>
+<body>
+
+  <!-- ================= TOP BAR (QUICK SERVICES) ================= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span><i class="fa-solid fa-location-dot"></i>
+          <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer"> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang 20149 </a>
+        </span>
+        <span class="hide-mobile"><i class="fa-solid fa-envelope"></i> 
+          <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+        </span>
+      </div>
+      <div class="topbar-links">
+        <a href="https://dashboard.upmimedan.ac.id/mahasiswa/login" target="_blank" rel="noopener noreferrer">SIAKAD</a>
+        <a href="#elearning">E-Learning</a>
+        <a href="https://upmi.ac.id/jurnal-upmi" target="_blank" rel="noopener noreferrer">OJS Journal</a>
+        <a href="https://upmi.ac.id/" target="_blank" rel="noopener noreferrer">UPMI Portal</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER & NAVBAR ================= -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <!-- Brand / Logo -->
+      <a href="#beranda" class="brand">
+        <img src="../assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">FACULTY OF AGRICULTURE</span>
+          <span class="brand-subtitle">Universitas Pembinaan Masyarakat Indonesia</span>
+        </div>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="nav-toggle" id="navToggle" aria-label="Open Navigation Menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link active">Home</a></li>
+
+          <li class="nav-item-dropdown">
+            <a href="#profil" class="nav-link dropdown-trigger">
+              Profile <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+                <li><a href="profil.html#sambutan-sejarah">Welcome Remarks & History</a></li>
+                <li><a href="profil.html#visi-misi">Vision, Mission & Objectives</a></li>
+                <li><a href="profil.html#pimpinan">Leadership & Structure</a></li>
+                <li><a href="profil.html#akreditasi">Accreditation & Quality</a></li>
+                <li><a href="profil.html#mitra">Partner Collaborations</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item-dropdown">
+            <a href="#prodi" class="nav-link dropdown-trigger">
+              Study Programs <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="prodi-agroteknologi.html" data-select-tab="agroteknologi">S1 Agrotechnology</a></li>
+              <li><a href="prodi-agribisnis.html" data-select-tab="agribisnis">S1 Agribusiness</a></li>
+              <li><a href="#kurikulum">OBE Curriculum</a></li>
+            </ul>
+          </li>
+
+          <li><a href="fasilitas-riset.html" class="nav-link">Facilities & Research</a></li>
+          <li><a href="#berita" class="nav-link">News & Events</a></li>
+          <li class="nav-cta-wrapper">
+            <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Apply PMB</a>
+          </li>
+          
+          <!-- Language Switcher ID / EN (Responsive Desktop & Mobile) -->
+          <li class="nav-lang-wrapper">
+            <div class="lang-switcher" aria-label="Select Language">
+              <a href="../index.html" class="lang-btn">ID</a>
+              <span class="lang-divider">|</span>
+              <a href="index.html" class="lang-btn active">EN</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="beranda">
+    <div class="hero-pattern"></div>
+    <div class="container hero-grid">
+      <div class="hero-content fade-up">
+        <div class="hero-badge">
+          <i class="fa-solid fa-leaf"></i> Leading Campus for Sustainable Agricultural Innovation
+        </div>
+        <h1>Building the Future of Food Security & Modern Agribusiness</h1>
+        <p>
+          The Faculty of Agriculture at UPMI integrates eco-friendly technology-based agronomy, 
+          integrated field practice, and agribusiness entrepreneurship to produce job-ready and competitive graduates.
+        </p>
+        <div class="hero-actions">
+          <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+            <i class="fa-solid fa-user-plus"></i> New Student Admissions
+          </a>
+          <a href="#prodi" class="btn btn-outline-light btn-lg">
+            Explore Study Programs
+          </a>
+        </div>
+      </div>
+
+      <!-- Highlight Card on Right Side of Hero -->
+      <div class="hero-card fade-up">
+        <div class="hero-card-header">
+          <span class="status-dot"></span> New Student Admissions A.Y. 2026/2027
+        </div>
+        <h3>Why Choose Faculty of Agriculture UPMI?</h3>
+        <ul class="hero-checklist">
+          <li>
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <strong>Outcome-Based Education (OBE) Curriculum</strong>
+              <span>Aligned with the needs of the plantation & food industries.</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <strong>Experimental Farm & Integrated Laboratories</strong>
+              <span>Hands-on practicums in cultivation, soil analysis, and plant protection.</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+              <strong>Scholarships & Merdeka Belajar Program</strong>
+              <span>Opportunities for student research grants and industry internships.</span>
+            </div>
+          </li>
+        </ul>
+        <a href="#fasilitas" class="hero-card-link">
+          View Practicum Facilities <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Faculty Statistics Bar -->
+    <div class="container">
+      <div class="stats-bar fade-up">
+        <div class="stat-item">
+          <span class="stat-number" data-target="2">0</span>
+          <span class="stat-label">Accredited Study Programs</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Industry & Plantation Partners</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="92">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Employed & Entrepreneurial Graduates</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="4">0</span>
+          <span class="stat-label">Laboratories & Research Plots</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROFILE & VISION MISSION ================= -->
+  <section class="section" id="profil">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Faculty Profile</span>
+        <h2>Dedication to the Advancement of Tropical Agricultural Science</h2>
+        <p>
+          Grounded in the values of community service and empowerment, the Faculty of Agriculture at UPMI serves as a center for education, 
+          applied research, and farmer empowerment in North Sumatra.
+        </p>
+      </div>
+
+      <div class="profil-grid">
+        <div class="profil-box visi-box fade-up">
+          <div class="icon-circle">
+            <i class="fa-solid fa-bullseye"></i>
+          </div>
+          <h3>Faculty Vision</h3>
+          <p>
+            “To become a globally competitive Faculty of Agriculture that produces graduates grounded in Agro-technopreneurship, 
+            particularly in oil palm plantations and related agricultural sectors, intellectual excellence, 
+            and contributions to social justice in society.”
+          </p>
+        </div>
+
+        <div class="profil-box misi-box fade-up">
+          <div class="icon-circle">
+            <i class="fa-solid fa-compass"></i>
+          </div>
+          <h3>Core Missions</h3>
+          <ul class="misi-list">
+            <li>Deliver high-quality, adaptive, and innovative agricultural education grounded in oil palm appropriate technology and student-centered learning.</li>
+            <li>Produce competent graduates with national and international competitiveness, technopreneurial character, leadership skills, academic ethics, and a global perspective in sustainable agricultural development.</li>
+            <li>Develop and facilitate business innovation, agricultural technology, and oil palm agroindustry entrepreneurship to improve community welfare, industry competitiveness, and tangible contributions to regional and national development.</li>
+            <li>Build and expand national and international collaboration networks with universities, research institutions, government agencies, oil palm associations, and plantation industries to strengthen education, research, competency certification, and graduate employability.</li>
+            <li>Encourage and conduct innovative and applied research in agrotechnology, oil palm plantations, environmental sustainability, and community needs.</li>
+            <li>Integrate education, research, and community service in a multidisciplinary manner in sustainable oil palm plantation management, food security, and capacity building for farmers and agricultural industry stakeholders.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STUDY PROGRAMS (INTERACTIVE TABS) ================= -->
+  <section class="section section-tinted" id="prodi">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Academics</span>
+        <h2>Featured Study Programs</h2>
+        <p>Select a study program to view graduate competencies, scientific focus, and career prospects.</p>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="prodi-tabs fade-up" role="tablist">
+        <button class="tab-btn active" data-tab="agroteknologi" role="tab" aria-selected="true">
+          <i class="fa-solid fa-wheat-awn"></i> S1 Agrotechnology
+        </button>
+        <button class="tab-btn" data-tab="agribisnis" role="tab" aria-selected="false">
+          <i class="fa-solid fa-chart-line"></i> S1 Agribusiness
+        </button>
+      </div>
+
+      <!-- Tab Content 1: Agrotechnology -->
+      <div class="prodi-panel active fade-up" id="tab-agroteknologi">
+        <div class="prodi-card">
+          <div class="prodi-info">
+            <div class="prodi-badges">
+              <span class="badge-army">Degree: Sarjana Pertanian (S.P.)</span>
+              <span class="badge-outline">Study Period: 8 Semesters</span>
+            </div>
+            <h3>S1 Agrotechnology Study Program</h3>
+            <p>
+              Studies the mastery of sustainable crop production technology, ranging from plant breeding, 
+              soil fertility management, and integrated pest and disease control to precision agriculture (*smart farming*).
+            </p>
+            <div class="prodi-highlights">
+              <div>
+                <h4><i class="fa-solid fa-microscope"></i> Competency Focus</h4>
+                <ul>
+                  <li>Tropical Agronomy & Horticulture</li>
+                  <li>Soil Science & Land Conservation</li>
+                  <li>Plant Protection & Biotechnology</li>
+                </ul>
+              </div>
+              <div>
+                <h4><i class="fa-solid fa-briefcase"></i> Career Prospects</h4>
+                <ul>
+                  <li>Estate Assistant / Plantation Manager</li>
+                  <li>Agronomy Researcher & Consultant</li>
+                  <li>Seed & Fertilizer Industry Quality Control</li>
+                </ul>
+              </div>
+            </div>
+            <div class="prodi-footer-actions">
+              <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-army">Apply to This Program</a>
+              <a href="#kurikulum" class="btn btn-outline-army">Download Course Distribution</a>
+            </div>
+          </div>
+          <div class="prodi-visual">
+            <div class="visual-box">
+              <i class="fa-solid fa-seedling visual-big-icon"></i>
+              <h4>Cultivation & Land Research</h4>
+              <p>70% of learning is reinforced with laboratory practicums and direct observation at the experimental farm.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content 2: Agribusiness -->
+      <div class="prodi-panel" id="tab-agribisnis">
+        <div class="prodi-card">
+          <div class="prodi-info">
+            <div class="prodi-badges">
+              <span class="badge-army">Degree: Sarjana Pertanian (S.P.)</span>
+              <span class="badge-outline">Study Period: 8 Semesters</span>
+            </div>
+            <h3>S1 Agribusiness Study Program</h3>
+            <p>
+              Integrates agricultural science with modern business management, resource economics, supply chain management, 
+              digital marketing of agricultural products, and farmer institutional empowerment.
+            </p>
+            <div class="prodi-highlights">
+              <div>
+                <h4><i class="fa-solid fa-coins"></i> Competency Focus</h4>
+                <ul>
+                  <li>Agribusiness Operations & Financial Management</li>
+                  <li>Supply Chain & Agricultural Product Marketing</li>
+                  <li>Agricultural Extension & Rural Sociology</li>
+                </ul>
+              </div>
+              <div>
+                <h4><i class="fa-solid fa-briefcase"></i> Career Prospects</h4>
+                <ul>
+                  <li>Independent Entrepreneur / Agropreneur</li>
+                  <li>Banking Agribusiness Credit Analyst</li>
+                  <li>Supply Chain & Food Export Manager</li>
+                </ul>
+              </div>
+            </div>
+            <div class="prodi-footer-actions">
+              <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-army">Apply to This Program</a>
+              <a href="#kurikulum" class="btn btn-outline-army">Download Course Distribution</a>
+            </div>
+          </div>
+          <div class="prodi-visual">
+            <div class="visual-box">
+              <i class="fa-solid fa-hand-holding-dollar visual-big-icon"></i>
+              <h4>Food Business Innovation</h4>
+              <p>Students are equipped with agricultural business incubation and partnership case studies alongside agribusiness industry practitioners.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FACILITIES & LABORATORIES ================= -->
+  <section class="section" id="fasilitas">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Facilities & Infrastructure</span>
+        <h2>Academic Facilities & Laboratories</h2>
+        <p>Supporting student practicum activities and applied faculty research in the field of agriculture.</p>
+      </div>
+
+      <div class="fasilitas-grid">
+        <article class="fasilitas-card fade-up">
+          <div class="fasilitas-icon"><i class="fa-solid fa-flask"></i></div>
+          <h3>Soil Science & Agronomy Lab</h3>
+          <p>Facilities for soil nutrient testing, organic fertilizer quality analysis, and superior seed germination testing.</p>
+        </article>
+
+        <article class="fasilitas-card fade-up">
+          <div class="fasilitas-icon"><i class="fa-solid fa-bug-slash"></i></div>
+          <h3>Plant Protection Lab</h3>
+          <p>Identification of plant-disturbing organisms (OPT), biological microbe culture, and integrated pest management.</p>
+        </article>
+
+        <article class="fasilitas-card fade-up">
+          <div class="fasilitas-icon"><i class="fa-solid fa-tractor"></i></div>
+          <h3>Experimental Farm & Greenhouse</h3>
+          <p>Practical cultivation plots for food crops, horticulture, hydroponics, and plantation commodity nurseries.</p>
+        </article>
+
+        <article class="fasilitas-card fade-up">
+          <div class="fasilitas-icon"><i class="fa-solid fa-laptop-file"></i></div>
+          <h3>Agribusiness Studio & Library</h3>
+          <p>Access to thesis repositories, accredited scientific journals, and an agricultural business planning simulation room.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LATEST NEWS & EVENTS ================= -->
+  <section class="section section-tinted" id="berita">
+    <div class="container">
+      <div class="section-header-flex fade-up">
+        <div>
+          <span class="section-tag">Faculty Updates</span>
+          <h2>Latest News & Activities</h2>
+        </div>
+        <a href="berita.html" class="btn btn-outline-army">View All News</a>
+      </div>
+
+      <div class="berita-grid">
+        <!-- News 1 -->
+        <article class="berita-card fade-up" data-category="akademik">
+          <a href="berita/akademik/workshop-kurikulum-obe.html" class="berita-thumb">
+            <img src="../assets/img/berita/berita-akademik-obe.jpg" alt="UPMI Medan Impactful OBE Workshop" loading="lazy" />
+            <span class="berita-cat">Academics</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 07 December 2026</span>
+            <h3>
+              <a href="berita/akademik/workshop-kurikulum-obe.html">UPMI Medan Impactful OBE Workshop: From Curriculum Mapping to Measuring Graduate Learning Outcomes</a>
+            </h3>
+            <p>UPMI Medan strengthens the understanding and implementation of Outcome-Based Education (OBE) curricula alongside national speakers at Aula Kampus 3.</p>
+            <a href="berita/akademik/workshop-kurikulum-obe.html" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- News 2 -->
+        <article class="berita-card fade-up" data-category="pengabdian">
+          <a href="berita/pengabdian/pelepasan-tim-hibah-aksara-upmi.html" class="berita-thumb">
+            <img src="../assets/img/berita/berita-pengabdian-aksara.jpg" alt="Rector of UPMI Medan Sends Off the Implementing Team of the Impactful Student Grant Program (AKSARA)" loading="lazy" />
+            <span class="berita-cat">Community Service</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 23 October 2026</span>
+            <h3>
+              <a href="berita/pengabdian/pelepasan-tim-hibah-aksara-upmi.html">Rector of UPMI Medan Sends Off the Implementing Team of the Impactful Student Grant Program (AKSARA), Driving Farmer Empowerment through Agricultural Innovation and Digitalization</a>
+            </h3>
+            <p>This cross-program collaborative initiative in Desa Besar II Terjun, Serdang Bedagai focuses on utilizing Kasgotchar fertilizer and sustainable farm digitalization.</p>
+            <a href="berita/pengabdian/pelepasan-tim-hibah-aksara-upmi.html" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- News 3 -->
+        <article class="berita-card fade-up" data-category="prestasi">
+          <a href="berita/prestasi/12-dosen-upmi-meraih-dana-hibah-2026.html" class="berita-thumb">
+            <img src="../assets/img/berita/berita-prestasi-1.jpg" alt="12 UPMI Medan Lecturers Successfully Secure 2026 Research and Community Service Grant Funding" loading="lazy" />
+            <span class="berita-cat">Achievements</span>
+          </a>
+          <div class="berita-body">
+            <span class="berita-date"><i class="fa-regular fa-calendar"></i> 5 June 2026</span>
+            <h3>
+              <a href="berita/prestasi/12-dosen-upmi-meraih-dana-hibah-2026.html">12 UPMI Medan Lecturers Successfully Secure 2026 Research and Community Service Grant Funding</a>
+            </h3>
+            <p>A total of 12 UPMI Medan lecturers—including lecturers from the Faculty of Agriculture—received 2026 BIMA Grant funding to strengthen research and community service.</p>
+            <a href="berita/prestasi/12-dosen-upmi-meraih-dana-hibah-2026.html" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CALL TO ACTION PMB ================= -->
+  <section class="cta-pmb" id="pmb">
+    <div class="container cta-pmb-inner fade-up">
+      <div class="cta-pmb-text">
+        <span class="badge-gold-soft">New Student Admissions</span>
+        <h2>Ready to Become Part of the Next Generation of Agricultural Innovators?</h2>
+        <p>Get information on admission pathways, tuition fee details, and scholarship programs at the Faculty of Agriculture UPMI.</p>
+      </div>
+      <div class="cta-pmb-actions">
+        <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener" class="btn btn-gold btn-lg">
+          Register Online Now
+        </a>
+        <a href="#kontak" class="btn btn-outline-light btn-lg">
+          Consult PMB Admin
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="kontak">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand footer-brand">
+            <img src="../assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+            <div class="brand-text">
+                <span class="brand-title">FACULTY OF AGRICULTURE</span>
+                <span class="brand-subtitle">UPMI Medan</span>
+            </div>
+        </div>
+        <p class="footer-desc">
+          Producing competent agricultural graduates with integrity who are capable of creating real solutions for the agriculture and food sectors.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/upmimedanofficial/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/p/Upmi-Medanofficial-61572258009393/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/@upmimedannofficial" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@upmimedanofficial" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Study Programs</h4>
+        <ul>
+          <li><a href="#prodi">S1 Agrotechnology</a></li>
+          <li><a href="#prodi">S1 Agribusiness</a></li>
+          <li><a href="#kurikulum">Academic Calendar</a></li>
+          <li><a href="#fasilitas">Experimental Farm & Labs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Digital Services</h4>
+        <ul>
+          <li><a href="https://dashboard.upmimedan.ac.id/mahasiswa/login" target="_blank" rel="noopener noreferrer">Student Portal</a></li>
+          <li><a href="https://dashboard.upmimedan.ac.id/dosen/login" target="_blank" rel="noopener noreferrer">Lecturer Portal</a></li>
+          <li><a href="#elearning">E-Learning UPMI</a></li>
+          <li><a href="https://upmi.ac.id/jurnal-upmi" target="_blank" rel="noopener noreferrer">Agricultural Scientific Journal</a></li>
+          <li><a href="https://upmi.ac.id/LSP-DAN-PUSAT-KARIR/tracer" target="_blank" rel="noopener noreferrer">Alumni Tracer Study</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Faculty Contact</h4>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus I:</strong> Jl. Teladan No. 15, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20217 — 
+              <a href="https://maps.app.goo.gl/xDyAohk98eztLFNKA" target="_blank" rel="noopener noreferrer">Map</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus II:</strong> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang, Sumatera Utara 20149 — 
+              <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer">Map</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus III:</strong> Jl. Teladan No. 21, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20214 — 
+              <a href="https://maps.app.goo.gl/xAySPYG81AcNcwAj9" target="_blank" rel="noopener noreferrer">Map</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <a href="https://wa.me/6283197892765">+62 831-9789-2765</a> &middot; 
+              <a href="https://wa.me/6285361448416">+62 853-6144-8416</a> &middot; 
+              <a href="https://wa.me/6281397013663">+62 813-9701-3663</a> &middot; 
+              <a href="https://wa.me/6281375101017">+62 813-7510-1017</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+            </div>
+          </li>
+          <li><i class="fa-regular fa-clock"></i> Monday – Saturday: 08.00 – 17.00 WIB</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Faculty of Agriculture — Universitas Pembinaan Masyarakat Indonesia (UPMI). All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button (Convenient for Mobile Users) -->
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Separate JavaScript File -->
+  <script src="../js/script.js" defer></script>
+</body>
+</html>

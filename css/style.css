@@ -3353,3 +3353,121 @@
     border-radius: var(--radius-md);
   }
 }
+
+/* ==========================================================================
+   21. PERAPIAN TATA LETAK TOP NAVBAR (DESKTOP & LAPTOP)
+   ========================================================================== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-title {
+  font-size: 1rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.brand-subtitle {
+  font-size: 0.73rem;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+/* Pengaturan khusus tampilan Desktop agar semua menu tetap 1 baris */
+@media (min-width: 993px) {
+  .nav-menu {
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-list {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .nav-link,
+  .dropdown-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    font-size: 0.9rem;
+    padding: 8px 2px;
+  }
+
+  .dropdown-trigger i {
+    font-size: 0.72rem;
+    margin-left: 2px;
+  }
+
+  .nav-cta-wrapper {
+    flex-shrink: 0;
+  }
+
+  .nav-cta-wrapper .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    padding: 9px 16px;
+    font-size: 0.88rem;
+    line-height: 1.2;
+    border-radius: 8px;
+  }
+
+  .nav-lang-wrapper {
+    flex-shrink: 0;
+  }
+
+  .lang-switcher {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+  }
+}
+
+/* Penyesuaian proporsi pada layar laptop ukuran sedang (993px - 1240px) */
+@media (min-width: 993px) and (max-width: 1240px) {
+  .brand-logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .brand-title {
+    font-size: 0.9rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.66rem;
+  }
+
+  .nav-list {
+    gap: 12px;
+  }
+
+  .nav-link,
+  .dropdown-trigger {
+    font-size: 0.83rem;
+  }
+
+  .nav-cta-wrapper .btn {
+    padding: 8px 12px;
+    font-size: 0.82rem;
+  }
+}

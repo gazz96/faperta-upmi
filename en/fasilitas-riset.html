@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Laboratory Facilities, Experimental Farm, Research, and Community Service of the Faculty of Agriculture, UPMI Medan." />
+  <title>Facilities & Research | Faculty of Agriculture UPMI</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  
+  <!-- Favicon Logo -->
+  <link rel="icon" type="image/png" href="../assets/img/logo-upmi-4.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Separate CSS File -->
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <span><i class="fa-solid fa-location-dot"></i>
+          <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer"> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang 20149 </a>
+        </span>
+        <span class="hide-mobile"><i class="fa-solid fa-envelope"></i> 
+          <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+        </span>
+      </div>
+      <div class="topbar-links">
+        <a href="https://dashboard.upmimedan.ac.id/mahasiswa/login" target="_blank" rel="noopener noreferrer">SIAKAD</a>
+        <a href="#elearning">E-Learning</a>
+        <a href="https://upmi.ac.id/jurnal-upmi" target="_blank" rel="noopener noreferrer">OJS Journal</a>
+        <a href="index.html">Faculty Portal</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER & NAVBAR ================= -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="../assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">FACULTY OF AGRICULTURE</span>
+          <span class="brand-subtitle">Universitas Pembinaan Masyarakat Indonesia</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open Navigation Menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+
+          <li class="nav-item-dropdown">
+            <a href="profil.html" class="nav-link dropdown-trigger">
+              Profile <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="profil.html#sambutan-sejarah">Welcome Remarks & History</a></li>
+              <li><a href="profil.html#visi-misi">Vision, Mission & Objectives</a></li>
+              <li><a href="profil.html#pimpinan">Leadership & Structure</a></li>
+              <li><a href="profil.html#akreditasi">Accreditation & Quality</a></li>
+              <li><a href="profil.html#mitra">Partner Collaborations</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item-dropdown">
+            <a href="index.html#prodi" class="nav-link dropdown-trigger">
+              Study Programs <i class="fa-solid fa-chevron-down"></i>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a href="prodi-agroteknologi.html">S1 Agrotechnology</a></li>
+              <li><a href="prodi-agribisnis.html">S1 Agribusiness</a></li>
+            </ul>
+          </li>
+
+          <li><a href="fasilitas-riset.html" class="nav-link active">Facilities & Research</a></li>
+          <li><a href="berita.html" class="nav-link">News & Events</a></li>
+          <li class="nav-cta-wrapper">
+            <a href="https://upmi.ac.id/alur-pendaftaran#formpendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Apply PMB</a>
+          </li>
+
+          <!-- Language Switcher ID / EN (Responsive Desktop & Mobile) -->
+          <li class="nav-lang-wrapper">
+            <div class="lang-switcher" aria-label="Select Language">
+              <a href="../fasilitas-riset.html" class="lang-btn">ID</a>
+              <span class="lang-divider">|</span>
+              <a href="fasilitas-riset.html" class="lang-btn active">EN</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= PAGE HERO ================= -->
+  <section class="page-hero">
+    <div class="hero-pattern"></div>
+    <div class="container page-hero-inner fade-up">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span class="current">Facilities & Research</span>
+      </nav>
+
+      <div class="page-hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-flask-vial"></i> Practicum Facilities & Tridharma</span>
+        <h1>Academic, Research & Community Service Facilities</h1>
+        <p>
+          Support from integrated laboratories, an experimental farm, and research innovation centers to facilitate 
+          practice-based learning and the development of sustainable agricultural solutions.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STICKY SUB-NAVIGATION ================= -->
+  <div class="subnav-wrapper">
+    <div class="container">
+      <div class="subnav-scroll">
+        <a href="#laboratorium" class="subnav-link">Laboratories & Land</a>
+        <a href="#penelitian" class="subnav-link">Research & Innovation</a>
+        <a href="#pengabdian" class="subnav-link">Assisted Villages</a>
+        <a href="https://upmi.ac.id/jurnal-upmi" target="_blank" rel="noopener noreferrer" class="subnav-link">Scientific Journal (OJS)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 1. LABORATORIES & EXPERIMENTAL FARM ================= -->
+  <section class="section" id="laboratorium">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Practicum Facilities</span>
+        <h2>Laboratories & Experimental Plots</h2>
+        <p>Click the detail button on each facility to view equipment specifications and practicum activities.</p>
+      </div>
+
+      <!-- Facility Category Filter -->
+      <div class="semester-filter-bar fade-up" role="tablist">
+        <button class="sem-btn fas-filter-btn active" data-fas="all">All Facilities</button>
+        <button class="sem-btn fas-filter-btn" data-fas="laboratorium">Laboratories</button>
+        <button class="sem-btn fas-filter-btn" data-fas="lahan">Farm & Greenhouse</button>
+        <button class="sem-btn fas-filter-btn" data-fas="penunjang">Studio & Library</button>
+      </div>
+
+      <div class="fasilitas-detail-grid" id="fasilitasDetailGrid">
+        <!-- Item 1 -->
+        <article class="fas-box fade-up" data-fas="laboratorium">
+          <div class="fas-banner bg-army-1">
+            <span class="fas-badge">Laboratory</span>
+            <i class="fa-solid fa-flask"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Soil Science & Land Fertility Laboratory</h3>
+            <p>Used for practicums analyzing physical and chemical soil properties, pH measurement, organic carbon (C-organic) content, and fertilizer formulation.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Soil Science & Land Fertility Laboratory"
+              data-cat="Main Laboratory"
+              data-desc="Supports Fundamentals of Soil Science, Soil Fertility & Fertilization courses, as well as undergraduate thesis research for S1 Agrotechnology students."
+              data-specs="Digital pH Meter & EC Meter|Spectrophotometer & Nutrient Testing Equipment (N, P, K)|Soil Sample Drying Oven & Analytical Balance|Undisturbed Soil Sampling Kit (Ring Sample)">
+              View Details & Equipment <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="fas-box fade-up" data-fas="laboratorium">
+          <div class="fas-banner bg-army-2">
+            <span class="fas-badge">Laboratory</span>
+            <i class="fa-solid fa-bug-slash"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Plant Protection & Microbiology Laboratory</h3>
+            <p>A facility for identifying plant pests and diseases, isolating antagonistic fungi/bacteria, and propagating biological control agents.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Plant Protection & Microbiology Laboratory"
+              data-cat="Main Laboratory"
+              data-desc="A center for identifying Plant-Disturbing Organisms (OPT) and developing eco-friendly biopesticides."
+              data-specs="High-Magnification Binocular & Stereo Microscopes|Laminar Air Flow (LAF) & Sterilization Autoclave|Microbial Culture Incubator & Pest Insectarium Collection|Botanical Pesticide Efficacy Testing Equipment">
+              View Details & Equipment <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="fas-box fade-up" data-fas="lahan">
+          <div class="fas-banner bg-army-3">
+            <span class="fas-badge">Farm & Greenhouse</span>
+            <i class="fa-solid fa-tractor"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Experimental Farm & Greenhouse</h3>
+            <p>Practical cultivation plots for food crops, horticulture, NFT hydroponic installations, and plantation commodity nurseries.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Experimental Farm & Greenhouse"
+              data-cat="Integrated Practicum Land"
+              data-desc="Used for field practicums in Fundamentals of Agronomy, Experimental Design, Horticulture, and student undergraduate thesis research."
+              data-specs="Nursery Greenhouse & Controlled Crop Cultivation|NFT Hydroponic Installation & Automated Drip Irrigation|Demonstration Plots for Food Crops & Tropical Vegetables|Compost House & Organic Fertilizer Production Unit">
+              View Details & Equipment <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 4 -->
+        <article class="fas-box fade-up" data-fas="laboratorium">
+          <div class="fas-banner bg-army-1">
+            <span class="fas-badge">Laboratory</span>
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Agronomy & Seed Technology Laboratory</h3>
+            <p>Facilities for seed germination testing, seedling vigor analysis, plant growth analysis, and laboratory-scale tissue culture.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Agronomy & Seed Technology Laboratory"
+              data-cat="Main Laboratory"
+              data-desc="Trains student precision in certifying superior seed quality and vegetative plant propagation."
+              data-specs="Seed Germinator (Germination Testing Equipment)|Digital Leaf Area Meter & Chlorophyll Meter|Tissue Culture Room & Illuminated Incubation Racks|Seed Moisture Tester & Precision Balance">
+              View Details & Equipment <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 5 -->
+        <article class="fas-box fade-up" data-fas="penunjang">
+          <div class="fas-banner bg-army-2">
+            <span class="fas-badge">Studio & Incubator</span>
+            <i class="fa-solid fa-laptop-file"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Agribusiness Studio & Supply Chain Simulation</h3>
+            <p>A space for agricultural economic data analysis, business feasibility planning, agroindustrial product packaging design, and digital marketing.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Agribusiness Studio & Supply Chain Simulation"
+              data-cat="S1 Agribusiness Supporting Facility"
+              data-desc="An entrepreneurship incubation hub for S1 Agribusiness students to design business models and digital marketing strategies for agricultural commodities."
+              data-specs="Statistical Analysis & Financial Feasibility Software|Mini Studio for Product Photography & Agroindustrial Packaging|Group Discussion Room & Business Negotiation Simulation|Access to National Food Commodity Price Databases">
+              View Details & Equipment <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 6 -->
+        <article class="fas-box fade-up" data-fas="penunjang">
+          <div class="fas-banner bg-army-3">
+            <span class="fas-badge">Academic Literacy</span>
+            <i class="fa-solid fa-book-bookmark"></i>
+          </div>
+          <div class="fas-body">
+            <h3>Faculty Reading Room & Thesis Repository</h3>
+            <p>Provides a collection of agricultural textbooks, national seminar proceedings, alumni theses, and integrated e-journal access.</p>
+            <button type="button" class="btn btn-outline-army btn-sm open-fas-modal"
+              data-title="Faculty Reading Room & Thesis Repository"
+              data-cat="Academic Supporting Facility"
+              data-desc="Supports students in drafting research proposals, conducting literature reviews, and writing scientific articles."
+              data-specs="Reference Book Collection on Agronomy, Soil Science & Agribusiness|Archive of Final Projects / Theses of Faperta UPMI Graduates|Campus Wi-Fi Access & Journal Search Computers|Comfortable Air-Conditioned Reading Room">
+              View Details & Equipment <i class="fa-solid fa-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 2. RESEARCH & INNOVATION PRODUCTS ================= -->
+  <section class="section section-tinted" id="penelitian">
+    <div class="container">
+      <div class="section-header text-center fade-up">
+        <span class="section-tag">Applied Research</span>
+        <h2>Research Focus & Innovation Products</h2>
+        <p>Featured research works by lecturers and students of the Faculty of Agriculture UPMI oriented toward cultivation efficiency and economic added value.</p>
+      </div>
+
+      <div class="inovasi-grid">
+        <article class="inovasi-card fade-up">
+          <div class="inovasi-header">
+            <span class="badge-army">Biofertilizer Innovation</span>
+            <span class="inovasi-year">2026</span>
+          </div>
+          <h3>Formulation of Liquid Organic Fertilizer (POC) & Bioactive Compost from Plantation Waste</h3>
+          <p>Utilization of empty oil palm fruit bunches and market green waste enriched with phosphate-solubilizing microbes to improve fertilization efficiency.</p>
+          <div class="inovasi-meta">
+            <span><i class="fa-solid fa-user-pen"></i> S1 Agrotechnology Study Program Research Team</span>
+          </div>
+        </article>
+
+        <article class="inovasi-card fade-up">
+          <div class="inovasi-header">
+            <span class="badge-army">Smart Farming</span>
+            <span class="inovasi-year">2026</span>
+          </div>
+          <h3>Soil Moisture Sensor-Based Automated Drip Irrigation System</h3>
+          <p>A precision watering prototype for horticultural crop cultivation on limited land to reduce water consumption by up to 40%.</p>
+          <div class="inovasi-meta">
+            <span><i class="fa-solid fa-user-pen"></i> Lecturer & Student Collaboration</span>
+          </div>
+        </article>
+
+        <article class="inovasi-card fade-up">
+          <div class="inovasi-header">
+            <span class="badge-army">Agribusiness Model</span>
+            <span class="inovasi-year">2025</span>
+          </div>
+          <h3>Value Chain Mapping & Marketing Digitalization of Horticultural Commodities</h3>
+          <p>A study on shortening the distribution chain of local farmers' harvests through direct partnerships with retail markets and culinary UMKM in Medan.</p>
+          <div class="inovasi-meta">
+            <span><i class="fa-solid fa-user-pen"></i> S1 Agribusiness Study Program Research Team</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3. COMMUNITY SERVICE & ASSISTED VILLAGES ================= -->
+  <section class="section" id="pengabdian">
+    <div class="container pengabdian-grid">
+      <div class="pengabdian-content fade-up">
+        <span class="section-tag">Community Service</span>
+        <h2>Assisted Village Mentoring & Farmer Empowerment</h2>
+        <p>
+          True to the identity of <strong>Universitas Pembinaan Masyarakat Indonesia</strong>, the academic community of the 
+          Faculty of Agriculture regularly goes into the field to mentor farmer groups, youth organizations (karang taruna), and agricultural processing UMKM.
+        </p>
+        <ul class="misi-list">
+          <li><strong>Mobile Agricultural Clinic:</strong> Consultation on plant pest and disease diagnosis as well as direct soil pH testing on farmers' fields.</li>
+          <li><strong>Downstream Processing & Product Packaging Training:</strong> Mentoring for P-IRT certification, simple farm bookkeeping, and digital marketing.</li>
+          <li><strong>Home-Yard Agriculture Demonstration Plots:</strong> Development of organic vegetable and hydroponic cultivation to support household food security.</li>
+        </ul>
+      </div>
+
+      <div class="pengabdian-stats-card fade-up">
+        <h3>Tridharma Community Service Achievements</h3>
+        <div class="pengabdian-metric">
+          <strong>12+</strong>
+          <span>Active Assisted Villages & Farmer Groups in North Sumatra</span>
+        </div>
+        <div class="pengabdian-metric">
+          <strong>25+</strong>
+          <span>Published Lecturer Research & Community Service Titles per Year</span>
+        </div>
+        <div class="pengabdian-metric">
+          <strong>100%</strong>
+          <span>Student Involvement through Thematic KKN & Student Grants</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. SCIENTIFIC JOURNAL PORTAL (OJS) ================= -->
+  <section class="section section-tinted" id="jurnal-ojs">
+    <div class="container">
+      <div class="jurnal-banner fade-up">
+        <div class="jurnal-info">
+          <span class="badge-army">Open Journal Systems (OJS)</span>
+          <h2>UPMI Agricultural & Agribusiness Scientific Journal</h2>
+          <p>
+            A publication platform for research results and scientific studies by lecturers, researchers, agricultural practitioners, and students 
+            in the fields of agronomy, soil science, plant protection, agricultural socio-economics, and food security.
+          </p>
+          <div class="jurnal-tags">
+            <span><i class="fa-solid fa-check"></i> Peer-Reviewed</span>
+            <span><i class="fa-solid fa-check"></i> Open Access</span>
+            <span><i class="fa-solid fa-check"></i> Published Twice a Year</span>
+          </div>
+        </div>
+        <div class="jurnal-actions">
+          <a href="https://upmi.ac.id/jurnal-upmi" target="_blank" rel="noopener noreferrer" class="btn btn-army btn-lg">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Visit OJS Journal Portal
+          </a>
+          <a href="#panduan-penulis" class="btn btn-outline-army">
+            Author Guidelines
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand footer-brand">
+          <img src="../assets/img/logo-upmi-4.png" alt="Logo UPMI" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-title">FACULTY OF AGRICULTURE</span>
+            <span class="brand-subtitle">UPMI Medan</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Producing competent agricultural graduates with integrity who are capable of creating real solutions for the agriculture and food sectors.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/upmimedanofficial/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.facebook.com/p/Upmi-Medanofficial-61572258009393/" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/@upmimedannofficial" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@upmimedanofficial" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Study Programs</h4>
+        <ul>
+          <li><a href="prodi-agroteknologi.html">S1 Agrotechnology</a></li>
+          <li><a href="prodi-agribisnis.html">S1 Agribusiness</a></li>
+          <li><a href="profil.html">Faculty Profile</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Digital Services</h4>
+        <ul>
+          <li><a href="https://dashboard.upmimedan.ac.id/mahasiswa/login" target="_blank" rel="noopener noreferrer">Student Portal</a></li>
+          <li><a href="https://dashboard.upmimedan.ac.id/dosen/login" target="_blank" rel="noopener noreferrer">Lecturer Portal</a></li>
+          <li><a href="#elearning">E-Learning UPMI</a></li>
+          <li><a href="https://upmi.ac.id/jurnal-upmi" target="_blank" rel="noopener noreferrer">Agricultural Scientific Journal</a></li>
+          <li><a href="https://upmi.ac.id/LSP-DAN-PUSAT-KARIR/tracer" target="_blank" rel="noopener noreferrer">Alumni Tracer Study</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Faculty Contact</h4>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus I:</strong> Jl. Teladan No. 15, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20217 — 
+              <a href="https://maps.app.goo.gl/xDyAohk98eztLFNKA" target="_blank" rel="noopener noreferrer">Map</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus II:</strong> Jl. Balai Desa, Marindal Dua, Kec. Patumbak, Kab. Deli Serdang, Sumatera Utara 20149 — 
+              <a href="https://maps.app.goo.gl/U7giEtZT96MPzveG7" target="_blank" rel="noopener noreferrer">Map</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Kampus III:</strong> Jl. Teladan No. 21, Teladan Barat, Kec. Medan Kota, Kota Medan, Sumatera Utara 20214 — 
+              <a href="https://maps.app.goo.gl/xAySPYG81AcNcwAj9" target="_blank" rel="noopener noreferrer">Map</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <a href="https://wa.me/6283197892765">+62 831-9789-2765</a> &middot; 
+              <a href="https://wa.me/6285361448416">+62 853-6144-8416</a> &middot; 
+              <a href="https://wa.me/6281397013663">+62 813-9701-3663</a> &middot; 
+              <a href="https://wa.me/6281375101017">+62 813-7510-1017</a>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <a href="mailto:upmimdnofficial@gmail.com" class="protected-email" data-user="upmimdnofficial" data-domain="gmail.com">upmimdnofficial@gmail.com</a>
+            </div>
+          </li>
+          <li><i class="fa-regular fa-clock"></i> Monday – Saturday: 08.00 – 17.00 WIB </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Faculty of Agriculture — Universitas Pembinaan Masyarakat Indonesia (UPMI). All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FACILITY DETAIL MODAL ================= -->
+  <div class="modal-overlay" id="fasModal" aria-hidden="true" role="dialog" aria-labelledby="fasModalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeFasModal" aria-label="Close Window">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="badge-army" id="fasModalCat">Laboratory</span>
+      <h3 id="fasModalTitle">Laboratory Name</h3>
+      <p id="fasModalDesc">Complete facility description.</p>
+      <div class="modal-specs-box">
+        <h4>Main Facilities & Equipment:</h4>
+        <ul class="misi-list" id="fasModalSpecs"></ul>
+      </div>
+      <div class="modal-footer">
+        <a href="https://upmi.ac.id/alur-pendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Apply to Study at Faperta UPMI</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="../js/script.js" defer></script>
+</body>
+</html>
