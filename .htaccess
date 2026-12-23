@@ -47,6 +47,7 @@ Options -Indexes
 # 5. PROTEKSI HOTLINKING GAMBAR (Mencegah situs lain mencuri bandwidth aset)
 # ==========================================================================
 <IfModule mod_rewrite.c>
+    RewriteEngine On
     RewriteCond %{HTTP_REFERER} !^$
     RewriteCond %{HTTP_REFERER} !^https?://(www\.)?upmi\.ac\.id [NC]
     RewriteRule \.(jpg|jpeg|png|gif|webp|svg)$ - [F,NC,L]
